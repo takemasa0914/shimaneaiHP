@@ -1,4 +1,25 @@
 "use strict";
+
+// Resolve bookmarks shared when all sections lived on the home page.
+if (document.body.dataset.page === "home") {
+  const movedSections = {
+    "/members": ["team", "team-title", "takeda-name", "hitsuwari-name", "education", "education-title", "kobayashi", "kobayashi-name", "okumura", "okumura-name", "kobayashi-works"],
+    "/services": ["services", "services-title", "industries", "industries-title"],
+    "/projects": ["projects", "projects-title", "learning", "learning-title", "hackathon", "hackathon-title", "heritage", "heritage-title", "heritage-gallery", "partnership", "partnership-title", "vision-title", "cycle", "cycle-title"]
+  };
+  function followOldBookmark() {
+    const fragment = window.location.hash.slice(1);
+    for (const [page, sections] of Object.entries(movedSections)) {
+      if (sections.includes(fragment)) {
+        window.location.replace(page + window.location.search + window.location.hash);
+        return;
+      }
+    }
+  }
+  followOldBookmark();
+  window.addEventListener("hashchange", followOldBookmark);
+}
+
 const menuButton = document.querySelector(".menu-toggle");
 const mobileMenu = document.getElementById("mobile-menu");
 if (menuButton && mobileMenu) {
@@ -11,7 +32,7 @@ if (menuButton && mobileMenu) {
     setMenu(menuButton.getAttribute("aria-expanded") !== "true");
   });
   mobileMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    const target = document.getElementById(link.hash.slice(1));
+    const target = link.pathname === window.location.pathname && document.getElementById(link.hash.slice(1));
     setMenu(false);
     if (target) {
       target.setAttribute("tabindex", "-1");

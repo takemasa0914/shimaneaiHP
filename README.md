@@ -4,7 +4,11 @@
 
 ## 構成
 
-- `dist/index.html`：理念、事業内容、実績、ハッカソン、メンバー、無料相談、拠点情報
+- `dist/index.html`：関連企業へのリンク、理念、拠点情報、無料相談
+- `dist/services.html`（`/services`）：業務内容と業種別の活用例
+- `dist/members.html`（`/members`）：代表・共同研究者・教育部門の協力者・研修講師の紹介と開発実績
+- `dist/projects.html`（`/projects`）：プロジェクト、ハッカソン、文化・学び・地域連携
+- `dist/pages.css`：関連企業のリンク、下層ページの見出しとナビゲーション
 - `dist/styles.css`：レスポンシブレイアウトとスクロール演出
 - `dist/script.js`：ナビゲーション、表示アニメーション、視差効果、相談先の接続
 - `dist/contact-config.js`：公開する無料相談の受付先
