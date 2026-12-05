@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#072342">
   <title>ShimaneAI｜次の1000年の物語を、島根から。</title>
-  <meta name="description" content="島根県邑南町を拠点に、企業のAI導入や学校の探究学習を支援するShimaneAI。業務内容、地域での取り組み、メンバーをご紹介します。">
+  <meta name="description" content="島根県邑南町を拠点に、企業のAI導入や学校の探究学習を支援するShimaneAI。HiroshimAIとのロボット・宇宙分野の連携構想、業務内容、メンバーをご紹介します。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="ShimaneAI｜次の1000年の物語を、島根から。">
-  <meta property="og:description" content="島根県邑南町を拠点に、企業のAI導入や学校の探究学習を支援するShimaneAI。業務内容、地域での取り組み、メンバーをご紹介します。">
+  <meta property="og:description" content="島根県邑南町を拠点に、企業のAI導入や学校の探究学習を支援するShimaneAI。HiroshimAIとのロボット・宇宙分野の連携構想、業務内容、メンバーをご紹介します。">
   <link rel="icon" href="/assets/shimaneai-icon.png" type="image/png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/vision.css">
   <link rel="stylesheet" href="/education.css">
   <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/frontiers.css">
   <script src="/contact-config.js" defer></script>
   <script src="/script.js" defer></script>
+  <script src="/scenes.js" defer></script>
 </head>
 <body id="top" data-page="home">
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -50,14 +52,38 @@
   </nav>
   <main id="main">
     <section id="home" class="home-cover" aria-labelledby="hero-title">
-      <img class="cover-landscape" src="/assets/shimane-landscape.jpg" width="1600" height="1200" alt="山あいに広がる島根県吉賀町・大井谷の棚田" fetchpriority="high">
+      <div class="scene-images" aria-hidden="true">
+        <div class="scene is-current" data-caption="島根県吉賀町・大井谷の棚田"><img src="/assets/terraces.webp" width="1440" height="810" alt="" fetchpriority="high"></div>
+        <div class="scene" data-caption="人と搬送ロボットが働く風景（構想イメージ）"><img src="/assets/robot-work.webp" width="828" height="463" alt="" decoding="async" fetchpriority="low"></div>
+        <div class="scene" data-caption="国際宇宙ステーションから見た夜明け　写真 NASA"><img src="/assets/earth-orbit.webp" width="1440" height="960" alt="" decoding="async" fetchpriority="low"></div>
+      </div>
       <div class="cover-inner container">
         <div class="cover-copy">
-          <h1 id="hero-title">次の<span class="cover-number">1000</span>年の物語を、<br>島根から。</h1>
+          <h1 id="hero-title"><span class="title-line"><span>次の<span class="cover-number">1000</span>年の</span></span><span class="title-line"><span>物語を、島根から。</span></span></h1>
           <p>企業の仕事に、学校の学びに。<br>島根の現場から、AIの使い方を一緒につくります。</p>
           <div class="cover-actions"><a class="cover-primary" href="/services">業務内容を見る</a><a class="cover-secondary" href="/members">メンバーを知る</a></div>
         </div>
-        <p class="cover-caption">島根県吉賀町・大井谷の棚田</p>
+      </div>
+      <div class="scene-bar container">
+        <div class="scene-controls" role="group" aria-label="背景の切り替え" hidden>
+          <button type="button" class="scene-choice" aria-pressed="true">島根の風景</button>
+          <button type="button" class="scene-choice" aria-pressed="false">ロボット</button>
+          <button type="button" class="scene-choice" aria-pressed="false">宇宙</button>
+          <button type="button" class="scene-playback" aria-label="背景の自動切り替えを停止"><span aria-hidden="true"></span></button>
+        </div>
+        <p class="scene-caption">島根県吉賀町・大井谷の棚田</p>
+      </div>
+    </section>
+
+    <section class="frontier-preview container" aria-labelledby="frontier-home-title">
+      <div class="frontier-heading">
+        <p class="eyebrow">SHIMANEAI <span>×</span> HIROSHIMAI</p>
+        <h2 id="frontier-home-title">広島と島根で挑む、<br>ロボットと宇宙。</h2>
+        <p>島根で人が担ってきた仕事を、ロボットはどこまで手伝えるか。宇宙から眺めると、この土地の何が見えるか。HiroshimAIと一緒に探る二つのテーマです。</p>
+      </div>
+      <div class="frontier-links">
+        <a class="frontier-link" href="/projects#robotics"><img src="/assets/robot-work.webp" width="828" height="463" alt="" loading="lazy"><span class="frontier-link-copy"><small>ROBOTICS</small><strong>地域の仕事とロボット</strong></span><span class="frontier-arrow" aria-hidden="true">↗</span></a>
+        <a class="frontier-link" href="/projects#space"><img src="/assets/earth-orbit.webp" width="1440" height="960" alt="" loading="lazy"><span class="frontier-link-copy"><small>SPACE</small><strong>宇宙から地域を知る</strong></span><span class="frontier-arrow" aria-hidden="true">↗</span></a>
       </div>
     </section>
 
@@ -116,6 +142,6 @@
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>少人数で豊かに暮らす未来を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a><details class="photo-credit"><summary>写真クレジット</summary><p id="photo-credit-text">メイン写真：島根県吉賀町・大井谷の棚田。<a href="https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BA%95%E8%B0%B7%E3%81%AE%E6%A3%9A%E7%94%B0%E5%85%A8%E6%99%AF.jpg" target="_blank" rel="noopener noreferrer">full moon69 / Wikimedia Commons</a>、<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>。表示に合わせてトリミング・文字を重ねています。</p></details></div></div></div></footer>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>少人数で豊かに暮らす未来を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a><details class="photo-credit"><summary>写真クレジット</summary><p id="photo-credit-text">メイン写真：島根県吉賀町・大井谷の棚田。<a href="https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BA%95%E8%B0%B7%E3%81%AE%E6%A3%9A%E7%94%B0%E5%85%A8%E6%99%AF.jpg" target="_blank" rel="noopener noreferrer">full moon69 / Wikimedia Commons</a>、<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>。表示に合わせてトリミング・文字を重ねています。 ロボットはShimaneAIの構想イメージです。宇宙の写真は<a href="https://commons.wikimedia.org/wiki/File:ISS-59_Sun%27s_first_rays_peek_above_Earth%27s_limb.jpg" target="_blank" rel="noopener noreferrer">NASA / ISS Expedition 59</a>（ISS059-E-027932）を使用しています。</p></details></div></div></div></footer>
 </body>
 </html>
