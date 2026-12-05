@@ -97,7 +97,6 @@
 @media (max-width: 850px) {
   .frontier-preview { grid-template-columns: 1fr; }
   .frontier-heading { max-width: 43em; }
-  .frontier-preview h2 br { display: none; }
   .frontier-link { aspect-ratio: 1.65; }
 }
 @media (max-width: 650px) {
