@@ -22,6 +22,12 @@
 .home-projects p { color: #40586e; }
 .home-projects a { font-weight: 600; text-decoration: underline; text-underline-offset: .22em; }
 .footer-links { flex-wrap: wrap; }
+.advisor-portrait { width: 100%; margin: 0; }
+.advisor-portrait figcaption { margin-top: 10px; color: var(--muted); font-size: .75rem; line-height: 1.7; }
+.advisor-portrait figcaption a { text-decoration: underline; text-underline-offset: .22em; }
+.advisor-portrait .person-photo { display: block; }
+@media (max-width: 760px) { .advisor-portrait { max-width: 380px; margin-inline: auto; } }
+.advisor-profile .person-roles a { text-decoration: underline; text-underline-offset: .22em; overflow-wrap: anywhere; }
 @media (max-width: 760px) {
   .partners-inner { width: 94%; justify-content: flex-start; gap: 0 16px; }
   .home-projects { grid-template-columns: minmax(0,1fr); gap: 6px; }
