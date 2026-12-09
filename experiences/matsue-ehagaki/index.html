@@ -3,58 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f5f1e6">
-  <meta name="description" content="宍道湖、松江城、堀川。松江の風景に好きな空の色とひとことを添えて、あなただけの絵はがきを作れます。">
-  <title>松江絵はがき｜水の都から、一筆。</title>
-  <link rel="icon" href="./stamp.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./print.js" defer></script>
-  <script src="./studio.js" defer></script>
+  <meta name="theme-color" content="#101824">
+  <meta name="description" content="松江城と宍道湖を望む星空の浮島で、感謝をひとつ灯すたび、あなたの樹が育ちます。">
+  <title>感謝の樹｜松江の星空</title>
+  <link rel="icon" type="image/svg+xml" href="./grove-mark.svg">
+  <link rel="stylesheet" href="./grove.css">
+  <script defer src="./landscape.js"></script>
+  <script defer src="./grove-scene.js"></script>
+  <script defer src="./grove-app.js"></script>
 </head>
 <body>
-  <header class="masthead"><div class="wrap mastrow">
-    <a class="brand" href="#top"><span class="brandmark" aria-hidden="true">〒</span>松江絵はがき</a>
-    <a class="gallery-link" href="#collection">絵柄見本帳 <span aria-hidden="true">↘</span></a>
-  </div></header>
-  <main id="top">
-    <div class="wrap">
-      <section class="workbench" aria-labelledby="title">
-        <div class="intro">
-          <p class="kicker"><i></i> MATSUE POSTCARD STUDIO</p>
-          <h1 id="title">水の都から、<br><span>一筆。</span></h1>
-          <p class="lead">松江の風景に、あなたの言葉を添えて。<br>一枚の絵はがきを仕立てましょう。</p>
-        </div>
-        <figure class="proof" id="preview">
-          <div class="proof-top"><span>仕上がり見本</span><span lang="en">POST CARD</span></div>
-          <div class="paper"><canvas id="card" width="1800" height="1200" role="img" aria-label="絵はがきの仕上がり"></canvas></div>
-          <figcaption><span class="loc"><span aria-hidden="true">●</span> 島根県松江市</span><span id="print-number"></span></figcaption>
-        </figure>
-        <form id="editor" class="editor" onsubmit="return false">
-          <div class="controls">
-            <fieldset><legend>風景</legend><div class="choices" id="scenes">
-              <label><input type="radio" name="scene" value="lake" checked><span>宍道湖</span></label>
-              <label><input type="radio" name="scene" value="castle"><span>松江城</span></label>
-              <label><input type="radio" name="scene" value="canal"><span>堀川</span></label>
-            </div></fieldset>
-            <fieldset><legend>空の色</legend><div class="choices colors">
-              <label><input type="radio" name="sky" value="day"><span><i class="day"></i>晴天</span></label>
-              <label><input type="radio" name="sky" value="sunset" checked><span><i class="sunset"></i>夕映え</span></label>
-              <label><input type="radio" name="sky" value="night"><span><i class="night"></i>月夜</span></label>
-            </div></fieldset>
-          </div>
-          <div class="labelrow"><label for="note">添えるひとこと</label><small id="count"></small></div>
-          <input type="text" id="note" autocomplete="off" aria-describedby="count" value="この景色を、あなたにも。" placeholder="例：また松江でお会いしましょう。">
-          <button class="save" id="save" type="button"><span aria-hidden="true" class="download">↓</span> 絵はがきを保存 <small>PNG</small></button>
-          <p class="status" id="status" role="status"></p>
-        </form>
-      </section>
-      <section id="collection" class="collection" aria-labelledby="collection-title">
-        <div class="collection-title"><div><p class="kicker"><i></i> THE COLLECTION</p><h2 id="collection-title">絵柄見本帳</h2></div><p>好きな絵柄を選んで、はがきに。</p></div>
-        <div class="tiles" id="tiles"></div>
-      </section>
-    </div>
-  </main>
-  <footer><div class="wrap foot"><span>〒　松江絵はがき</span><span>MATSUE, SHIMANE</span></div></footer>
-  <noscript>絵はがきの作成にはブラウザーのJavaScriptを有効にしてください。</noscript>
+<div id="grove">
+<header><span class="emblem">✧</span><span class="brand">LUMINA GROVE</span><span class="edition">松江 · 宍道湖</span></header>
+<main id="field"><canvas id="isle" tabindex="0" aria-label="左に松江城、右に宍道湖の嫁ヶ島を望む、感謝の樹の3D空間。ドラッグで回転、矢印キーで移動"></canvas>
+<div class="hero"><div class="over">THE GRATITUDE TREE</div><h1>感謝の樹</h1><p>あなたの「ありがとう」が、<br>この樹を育てる。</p><button id="write" class="gold">✧　感謝を灯す</button></div>
+<div class="cam"><button data-move="forward" title="前に歩く" aria-label="前に歩く">近づく</button><button data-move="back" title="後ろに歩く" aria-label="後ろに歩く">離れる</button><button data-move="home" aria-label="視点を戻す">視点を戻す</button></div>
+</main><div class="info"><div><small>LEADERSHIP LEVEL</small><strong id="lv"></strong><div class="track"><span id="progress"></span></div><span id="next"></span></div><div class="total"><strong id="lights">0</strong><span>感謝の灯り</span></div></div>
+<nav aria-label="広場メニュー"><button id="log">感謝の記録</button><button id="rank">ランキング</button><button id="guide">遊び方</button></nav><footer>この端末のブラウザーに記録されます。</footer>
+<div class="modal" id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="panelTitle"><button id="dismiss" aria-label="閉じる">×</button><div id="panel"></div></section></div><div id="msg" role="status" hidden></div></div>
+<noscript>感謝の樹を育てるにはブラウザーのJavaScriptを有効にしてください。</noscript>
 </body>
 </html>
