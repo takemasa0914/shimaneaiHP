@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/education.css">
   <link rel="stylesheet" href="/pages.css">
   <link rel="stylesheet" href="/frontiers.css">
+  <link rel="stylesheet" href="/journal.css">
   <script src="/contact-config.js" defer></script>
   <script src="/script.js" defer></script>
   <script src="/scenes.js" defer></script>
@@ -43,6 +44,29 @@
     </nav>
     <div class="reading-progress" aria-hidden="true"><span></span></div>
   </header>
+  <main id="main">
+    <section id="home" class="home-cover arrival" aria-labelledby="hero-title">
+      <div class="arrival-intro">
+        <p class="ink-label">2027年、島根の企業と考える働き方</p>
+        <h1 id="hero-title"><span class="arrival-prefix">次の</span><span class="arrival-count"><i>1000</i>年の</span><span class="arrival-end">物語を、島根から。</span></h1>
+        <p class="arrival-prose">AIで生まれた時間を、誰のために使おう。<br>新人と並んで働く。お客さまの話をゆっくり聴く。<br>その時間のつくり方を、現場で一緒に考えます。</p>
+        <a class="ink-button" href="/services">自社で起こせる変化を読む <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="arrival-frame">
+        <div class="arrival-image"><div class="scene-images" aria-hidden="true">
+        <div class="scene is-current" data-caption="島根県吉賀町・大井谷の棚田"><img src="/assets/terraces.webp" width="1440" height="810" alt="" fetchpriority="high"></div>
+        <div class="scene" data-caption="人と搬送ロボットが働く風景（構想イメージ）"><img src="/assets/robot-work.webp" width="828" height="463" alt="" decoding="async" fetchpriority="low"></div>
+        <div class="scene" data-caption="国際宇宙ステーションから見た夜明け　写真 NASA"><img src="/assets/earth-orbit.webp" width="1440" height="960" alt="" decoding="async" fetchpriority="low"></div>
+      </div></div>
+        <div class="arrival-bar"><p class="scene-caption">島根県吉賀町・大井谷の棚田</p><div class="scene-controls" role="group" aria-label="背景の切り替え" hidden>
+          <button type="button" class="scene-choice" aria-pressed="true">島根の風景</button>
+          <button type="button" class="scene-choice" aria-pressed="false">ロボット</button>
+          <button type="button" class="scene-choice" aria-pressed="false">宇宙</button>
+          <button type="button" class="scene-playback" aria-label="背景の自動切り替えを停止"><span aria-hidden="true"></span></button>
+        </div></div>
+      </div>
+    </section>
+
   <nav class="partners-strip" aria-label="関連企業">
     <div class="container partners-inner">
       <span class="partners-label">関連企業</span>
@@ -50,39 +74,24 @@
       <a href="https://www.hiroshimai.co.jp/" target="_blank" rel="noopener noreferrer">HiroshimAI<small>公式サイト</small><span class="sr-only">（新しいタブで開く）</span></a>
     </div>
   </nav>
-  <main id="main">
-    <section id="home" class="home-cover" aria-labelledby="hero-title">
-      <div class="scene-images" aria-hidden="true">
-        <div class="scene is-current" data-caption="島根県吉賀町・大井谷の棚田"><img src="/assets/terraces.webp" width="1440" height="810" alt="" fetchpriority="high"></div>
-        <div class="scene" data-caption="人と搬送ロボットが働く風景（構想イメージ）"><img src="/assets/robot-work.webp" width="828" height="463" alt="" decoding="async" fetchpriority="low"></div>
-        <div class="scene" data-caption="国際宇宙ステーションから見た夜明け　写真 NASA"><img src="/assets/earth-orbit.webp" width="1440" height="960" alt="" decoding="async" fetchpriority="low"></div>
-      </div>
-      <div class="cover-inner container">
-        <div class="cover-copy">
-          <h1 id="hero-title"><span class="title-line"><span>次の<span class="cover-number">1000</span>年の</span></span><span class="title-line"><span>物語を、島根から。</span></span></h1>
-          <p>2027年。AIで生まれた時間を、何に使おう。<br>働く人の笑顔も、お客さまと話す時間も。<br>島根から、仕事の未来を一緒につくります。</p>
-          <div class="cover-actions"><a class="cover-primary" href="#future-of-work">2027年の仕事を考える</a><a class="cover-secondary" href="/services">支援内容を見る</a></div>
-        </div>
-      </div>
-      <div class="scene-bar container">
-        <div class="scene-controls" role="group" aria-label="背景の切り替え" hidden>
-          <button type="button" class="scene-choice" aria-pressed="true">島根の風景</button>
-          <button type="button" class="scene-choice" aria-pressed="false">ロボット</button>
-          <button type="button" class="scene-choice" aria-pressed="false">宇宙</button>
-          <button type="button" class="scene-playback" aria-label="背景の自動切り替えを停止"><span aria-hidden="true"></span></button>
-        </div>
-        <p class="scene-caption">島根県吉賀町・大井谷の棚田</p>
-      </div>
+
+    <section class="reader-entry container" aria-labelledby="entry-title">
+      <div class="entry-heading"><p class="ink-label">仕事の悩みから探す</p><h2 id="entry-title">いま、職場で気になることは？</h2></div>
+      <nav class="reading-choices reading-choices-home" aria-label="職場の悩みから読み進める">
+          <a href="/services#marketing"><span>集客・広報</span><strong>商品の良さが伝わらない</strong><b aria-hidden="true">↘</b></a>
+          <a href="/services#services"><span>業務・引き継ぎ</span><strong>記録に追われている</strong><b aria-hidden="true">↘</b></a>
+          <a href="/services#philosophy"><span>人材育成・組織</span><strong>会議で本音が出ない</strong><b aria-hidden="true">↘</b></a>
+        </nav>
     </section>
 
     <section id="future-of-work" class="future-section" aria-labelledby="future-title">
       <div class="container future-layout">
         <div class="future-heading">
-          <p class="future-year">2027</p>
+          <p class="future-year"><span>仕事の分岐点</span>2027</p>
           <h2 id="future-title">仕事が速くなったら、<br>どう働きたいか。</h2>
         </div>
         <div class="future-story">
-          <p>例えば、介護の記録が30分早く終わった日。ずっと気になっていた入居者さんの話を、今日はゆっくり聴ける。その30分をどう使えるかは、現場の願いと、組織が何を大切にするかで決まります。</p>
+          <p class="editorial-intro">介護の記録が30分早く終わったら。<br>今日は、あの方の話をゆっくり聴けるだろうか。</p><p>その30分を何に使えるかは、働く人の願いと、組織が何を大切にするかで決まります。</p>
           <p>ShimaneAIは、2027年を、業務効率化が仕事の前提になり、働く人のウェルビーイングが経営の中心に近づく分岐点と捉えています。シンギュラリティとは、AIの進歩が人の予測を超え、社会の先行きを見通しにくくなるという仮説です。その時期には諸説があります。私たちは今から、何をAIに任せ、何に人の時間をかけるのかを話し合います。</p>
           <a class="text-link" href="/services#philosophy">経営と現場をつなぐ哲学顧問とは <span aria-hidden="true">↗</span></a>
         </div>
@@ -123,11 +132,10 @@
       </div>
     </section>
 
-    <div class="home-projects container">
-      <h2>地域の取り組み</h2>
-      <p>邑南町で進むエネルギーとデジタルのプロジェクト、地域企業のDX支援などをご紹介します。</p>
-      <a href="/projects">取り組み・実績を見る</a>
-    </div>
+    <aside class="field-feature container">
+      <div><p class="ink-label">島根の現場から</p><h2>邑南町の電力会社が、<br>地域のお金の流れを考える。</h2><p>おおなんきらりエネルギーとの取り組みでは、電気を届ける日々の接点から、町の中でお金が巡る仕組みを探っています。</p><a class="ink-link" href="/projects#projects">地域企業との取り組みを読む <span aria-hidden="true">→</span></a></div>
+      <div class="field-postmark" aria-hidden="true">邑南町<span>島根県</span></div>
+    </aside>
 
     <section id="company" class="company-section section" aria-labelledby="company-title">
       <div class="container company-grid"><div><p class="eyebrow">BASED IN ONAN, SHIMANE</p><h2 id="company-title">島根に根を張り、<br>一緒に進む。</h2><p class="company-intro">私たちの拠点は、島根県邑南町。<br>地域で働き、暮らす人のすぐそばから。</p></div><div><dl class="company-info"><div><dt>名称</dt><dd>ShimaneAI</dd></div><div><dt>本拠地</dt><dd>島根県邑智郡邑南町鱒渕107<br><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B3%B6%E6%A0%B9%E7%9C%8C%E9%82%91%E6%99%BA%E9%83%A1%E9%82%91%E5%8D%97%E7%94%BA%E9%B1%92%E6%B8%95107" target="_blank" rel="noopener noreferrer">Google マップで見る <span aria-hidden="true">↗</span></a></dd></div><div><dt>事業内容</dt><dd>哲学顧問・AI顧問、社員研修・組織づくり、<a href="/services#marketing">マーケティング支援（HP制作・SEO対策・AIO対策・SNS構築支援）</a>、受託開発・IoT開発</dd></div><div><dt>関連企業</dt><dd><a href="https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9240001067238" target="_blank" rel="noopener noreferrer">JapanAI Holdings（法人情報）<span class="sr-only">（新しいタブで開く）</span></a><br><a href="https://www.hiroshimai.co.jp/" target="_blank" rel="noopener noreferrer">HiroshimAI株式会社 <span aria-hidden="true">↗</span></a></dd></div><div><dt>お問い合わせ</dt><dd><a href="#consultation">無料相談のご案内 <span aria-hidden="true">↗</span></a></dd></div></dl></div></div>

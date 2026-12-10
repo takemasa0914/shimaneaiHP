@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/education.css">
   <link rel="stylesheet" href="/pages.css">
   <link rel="stylesheet" href="/frontiers.css">
+  <link rel="stylesheet" href="/journal.css">
   <script src="/script.js" defer></script>
 </head>
 <body id="top" data-page="projects">
@@ -42,14 +43,41 @@
     <div class="reading-progress" aria-hidden="true"><span></span></div>
   </header>
   <main id="main">
-    <header class="page-lead">
-      <div class="container">
-        <nav aria-label="パンくずリスト" class="crumb"><a href="/">ホーム</a><span aria-hidden="true">/</span><span aria-current="page">地域の取り組み</span></nav>
-        <h1>地域の取り組み</h1>
-        <p>企業の日々の仕事から、若者の学びや地域の文化へ。島根で進めているプロジェクトと、これからの連携をご紹介します。</p>
-        <nav class="page-jumps" aria-label="地域の取り組みのページ内メニュー"><a href="#frontiers">ロボット・宇宙</a><a href="#projects">実績</a><a href="#learning">若者の学び</a><a href="#hackathon">ハッカソン</a><a href="#heritage">文化とAI</a><a href="#partnership">連携のご相談</a></nav>
+    <header class="chapter-head chapter-region">
+      <div class="chapter-grid container">
+        <div class="chapter-copy">
+          <nav class="chapter-crumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">／</span><span aria-current="page">地域の取り組み</span></nav>
+          <p class="ink-label">地域の取り組み</p>
+          <h1>この土地の仕事を、<br>次の担い手へ。</h1><p class="chapter-deck">邑南町の電力会社と考える、お金の巡り方。若者が地域の人から学ぶ、手仕事や神楽。いま動いている現場と、これから試したい構想を訪ねます。</p>
+        </div>
+        <figure class="chapter-plate"><img src="/assets/shimane-kagura.jpg" alt="浜田市の福井大元神社で演じられる石見神楽「恵比須」" fetchpriority="high"><figcaption>石見神楽「恵比須」／浜田市　<a href="#heritage-gallery">写真出典</a></figcaption></figure>
       </div>
     </header>
+    <div class="chapter-index"><div class="container"><nav class="page-jumps" aria-label="地域の取り組みのページ内メニュー"><a href="#projects">地域企業との取り組み</a><a href="#frontiers">ロボット・宇宙</a><a href="#learning">若者の学び</a><a href="#hackathon">ハッカソン</a><a href="#heritage">文化とAI</a><a href="#partnership">連携のご相談</a></nav></div></div>
+
+
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <div class="section-label"><span>OUR PROJECTS</span><span>取り組み・実績</span></div>
+      <div class="section-heading"><h2 id="projects-title">地域企業とのプロジェクト</h2><p>地域の企業とともに取り組む、<br>具体的なプロジェクトをご紹介します。</p></div>
+      <div class="project-list">
+        <article class="project-row">
+          <div class="project-category"><span>PROJECT 01</span><p>ENERGY × DIGITAL</p></div>
+          <div class="project-body"><p class="project-client">おおなんきらりエネルギー</p><h3>電気を使う日常から、町のお金が巡る仕組みへ。</h3><p>地域の電力会社におけるJPYCの実装に取り組んでいます。エネルギーを起点に、地域のお金の循環を支える仕組みを目指します。</p></div>
+          <div class="project-tags"><span>エネルギー</span><span>決済のデジタル化</span></div>
+        </article>
+        <article class="project-row">
+          <div class="project-category"><span>PROJECT 02</span><p>LOCAL BUSINESS × DX</p></div>
+          <div class="project-body"><p class="project-client">有限会社ディブロ <span>／ 邑南町</span></p><h3>邑南町のものづくりを、現場から見直す。</h3><p>邑南町のディブロのDXを支援。地域企業の現場に寄り添い、デジタル技術を仕事の改善につなげる取り組みを進めています。</p></div>
+          <div class="project-tags"><span>地域産業</span><span>業務改善</span></div>
+        </article>
+      </div>
+      <div class="group-cases">
+        <div class="group-cases-heading"><div><p class="eyebrow">HIROSHIMAI TRACK RECORD</p><h3>HiroshimAIの導入実績</h3></div><a class="text-link" href="https://www.hiroshimai.co.jp/cases" target="_blank" rel="noopener noreferrer">公式の導入事例を見る <span aria-hidden="true">↗</span></a></div>
+        <p>製造業や医療など、HiroshimAIが重ねてきた導入経験。そのノウハウを学び、島根の企業の課題に合わせた支援へつなげます。以下は公式サイトに掲載されている導入企業の一部です。</p>
+        <ul class="client-grid"><li>株式会社室田工業</li><li>株式会社リスビー</li><li>医療法人 秋本クリニック</li><li>株式会社エフテックス</li><li>有吉花店</li><li>ROUTEグループ</li></ul>
+        <p class="source-note">上記はHiroshimAI株式会社の実績です。出典：<a href="https://www.hiroshimai.co.jp/cases" target="_blank" rel="noopener noreferrer">HiroshimAI公式「導入事例」</a>（2026年9月確認・敬称略・順不同）。</p>
+      </div>
+    </section>
 
     <section id="frontiers" class="joint-fields container" aria-labelledby="joint-title">
       <div class="frontier-heading">
@@ -76,29 +104,6 @@
         </article>
       </div>
       <a class="joint-consult" href="/#consultation">ロボット・宇宙分野の連携を相談する <span aria-hidden="true">→</span></a>
-    </section>
-
-    <section id="projects" class="section container" aria-labelledby="projects-title">
-      <div class="section-label"><span>OUR PROJECTS</span><span>取り組み・実績</span></div>
-      <div class="section-heading"><h2 id="projects-title">地域企業とのプロジェクト</h2><p>地域の企業とともに取り組む、<br>具体的なプロジェクトをご紹介します。</p></div>
-      <div class="project-list">
-        <article class="project-row">
-          <div class="project-category"><span>PROJECT 01</span><p>ENERGY × DIGITAL</p></div>
-          <div class="project-body"><p class="project-client">おおなんきらりエネルギー</p><h3>JPYCの実装</h3><p>地域の電力会社におけるJPYCの実装に取り組んでいます。エネルギーを起点に、地域のお金の循環を支える仕組みを目指します。</p></div>
-          <div class="project-tags"><span>エネルギー</span><span>決済のデジタル化</span></div>
-        </article>
-        <article class="project-row">
-          <div class="project-category"><span>PROJECT 02</span><p>LOCAL BUSINESS × DX</p></div>
-          <div class="project-body"><p class="project-client">有限会社ディブロ <span>／ 邑南町</span></p><h3>地域企業のDX支援</h3><p>邑南町のディブロのDXを支援。地域企業の現場に寄り添い、デジタル技術を仕事の改善につなげる取り組みを進めています。</p></div>
-          <div class="project-tags"><span>地域産業</span><span>業務改善</span></div>
-        </article>
-      </div>
-      <div class="group-cases">
-        <div class="group-cases-heading"><div><p class="eyebrow">HIROSHIMAI TRACK RECORD</p><h3>HiroshimAIの導入実績</h3></div><a class="text-link" href="https://www.hiroshimai.co.jp/cases" target="_blank" rel="noopener noreferrer">公式の導入事例を見る <span aria-hidden="true">↗</span></a></div>
-        <p>製造業や医療など、HiroshimAIが重ねてきた導入経験。そのノウハウを学び、島根の企業の課題に合わせた支援へつなげます。以下は公式サイトに掲載されている導入企業の一部です。</p>
-        <ul class="client-grid"><li>株式会社室田工業</li><li>株式会社リスビー</li><li>医療法人 秋本クリニック</li><li>株式会社エフテックス</li><li>有吉花店</li><li>ROUTEグループ</li></ul>
-        <p class="source-note">上記はHiroshimAI株式会社の実績です。出典：<a href="https://www.hiroshimai.co.jp/cases" target="_blank" rel="noopener noreferrer">HiroshimAI公式「導入事例」</a>（2026年9月確認・敬称略・順不同）。</p>
-      </div>
     </section>
 
     <section id="learning" class="learning-section section" aria-labelledby="learning-title">

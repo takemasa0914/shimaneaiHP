@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/vision.css">
   <link rel="stylesheet" href="/education.css">
   <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/journal.css">
   <script src="/script.js" defer></script>
 </head>
 <body id="top" data-page="services">
@@ -41,87 +42,101 @@
     <div class="reading-progress" aria-hidden="true"><span></span></div>
   </header>
   <main id="main">
-    <header class="page-lead">
-      <div class="container">
-        <nav aria-label="パンくずリスト" class="crumb"><a href="/">ホーム</a><span aria-hidden="true">/</span><span aria-current="page">業務内容</span></nav>
-        <h1>業務内容</h1>
-        <p>議事録は早く書けるようになった。次は、会議で誰もが意見を言えるようにしたい。そんな現場の声から、対話の進め方、社員の学び方、お客さまへの伝え方まで一緒に組み立てます。</p>
-        <nav class="page-jumps" aria-label="業務内容の関連メニュー"><a href="#philosophy">哲学顧問</a><a href="#learning">社員研修・組織づくり</a><a href="#marketing">マーケティング支援</a><a href="#services">AI活用・開発</a><a href="#industries">業種別の活用例</a><a href="/projects#frontiers">HiroshimAIとのロボット・宇宙連携</a></nav>
+    <header class="chapter-head chapter-service">
+      <div class="chapter-grid container">
+        <div class="chapter-copy">
+          <nav class="chapter-crumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">／</span><span aria-current="page">業務内容</span></nav>
+          <p class="ink-label">業務内容</p>
+          <h1>あなたの会社の、<br>明日の話。</h1><p class="chapter-deck">発信を続けても、注文にはつながらない。記録を終えると、話す時間が残らない。三つの職場を例に、ShimaneAIと取り組むと仕事がどう変わるかをたどります。</p>
+        </div>
+        <figure class="chapter-plate"><img src="/assets/workshop-story.webp" alt="工房で器の釉薬を見せる作り手と、スマートフォンで撮影するスタッフのイメージ" fetchpriority="high"><figcaption>ものづくりの現場を描いたイメージ（AI生成）</figcaption></figure>
       </div>
     </header>
+    
+    <div id="practice-title" class="service-route container"><nav class="reading-choices" aria-label="職場の悩みから読み進める">
+          <a href="#marketing"><span>集客・広報</span><strong>商品の良さが伝わらない</strong><b aria-hidden="true">↘</b></a>
+          <a href="#services"><span>業務・引き継ぎ</span><strong>記録に追われている</strong><b aria-hidden="true">↘</b></a>
+          <a href="#philosophy"><span>人材育成・組織</span><strong>会議で本音が出ない</strong><b aria-hidden="true">↘</b></a>
+        </nav></div>
 
-    <section class="practice-section container" aria-labelledby="practice-title">
-      <h2 id="practice-title">何を変えたいかで、支援を選べます。</h2>
-      <article id="philosophy" class="practice-row">
-        <div><p class="practice-label">PHILOSOPHY</p><h3>社外の哲学顧問<span>Chief Philosophy Officer（CPO）</span></h3></div>
-        <div class="practice-body"><p>「お客さまに早く答えることと、じっくり話を聴くこと。うちの店では、どちらをいつ大切にする？」経営者と社員が同じテーブルにつき、実際に迷った場面を持ち寄ります。武田正文が仏教・臨床心理学の対話の経験を生かし、会社が大切にしたいことを言葉にするのを手伝います。</p>
-          <p>哲学カフェで出た意見を一枚の判断指針にまとめ、次の会議や顧客対応で試します。意見が分かれた箇所も残し、実際の判断に役立ったかを翌月振り返ります。</p>
+    <div class="narratives">
+      <section id="marketing" class="account account-market" aria-labelledby="marketing-title">
+        <div class="account-inner container">
+          <div class="account-text">
+            <p class="ink-label">工房の広報担当になったら</p>
+            <h2 id="marketing-title">「いいね」の先に、<br>初めての注文が届くまで。</h2>
+            <p>器の写真には反応がある。でも、どこで買えるのかは、店を知っている人にしか分からない。まず、店頭でよく聞かれる「毎日の食卓で使えますか？」を一つの投稿にしてみます。</p>
+            <p>若手が職人の手元を撮り、使い方はホームページで詳しく紹介。サイズと価格、注文方法まで同じページで分かれば、遠くのお客さまも自分で選べます。翌月は、どの記事を読んだ人から相談が来たかを一緒に振り返ります。</p>
+            <details class="story-detail"><summary>HP制作・SEO対策・AIO対策・SNS構築支援の内容</summary>
+              <dl class="action-list">
+                <div><dt>SNS構築支援</dt><dd>届けたい相手に合う媒体を選び、InstagramやLINE公式アカウントの開設、プロフィール、最初の投稿と運用計画を整えます。</dd></div>
+                <div><dt>HP制作</dt><dd>取材、文章・写真の準備、新規制作やリニューアルを担当。スマートフォンで商品を比較し、注文・相談できるページをつくります。</dd></div>
+                <div><dt>SEO対策</dt><dd>お客さまが使う検索語をもとに記事と商品ページを結び、検索からの訪問や問い合わせを確かめます。</dd></div>
+                <div><dt>AIO対策</dt><dd>AI検索でも商品や会社を正確に理解できるよう、公式情報・実例・よくある質問と、その根拠や更新日を整理します。</dd></div>
+              </dl>
+            </details>
+            <a class="ink-link" href="/#consultation">自社の集客・発信を相談する <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="sample sample-shop">
+            <figcaption>あるお客さまが、器を選ぶまで <span>支援イメージ</span></figcaption>
+            <p class="customer-voice">「毎朝の食卓に、<br>この器を使いたい。」</p>
+            <ol class="reader-path">
+              <li><b>SNSで出会う</b><span>職人が器に釉薬をかける手元に惹かれる。</span></li>
+              <li><b>ホームページで選ぶ</b><span>手に持った写真で大きさを確かめる。</span></li>
+              <li><b>お店に問い合わせる</b><span>贈り物にできるか、作り手に相談する。</span></li>
+            </ol>
+          </figure>
         </div>
-      </article>
-      <article id="learning" class="practice-row">
-        <div><p class="practice-label">LEARNING</p><h3>自社の仕事で学ぶAI研修<span>コミュニケーションと組織づくり</span></h3></div>
-        <div class="practice-body"><p>AIが下書きをつくっても、上司の確認に三日かかる。そんなときは、承認が止まる理由を社員と一緒に探ります。教育工学の考え方を使い、できるようになりたい行動、練習する場面、身についたか確かめる方法を先に決めます。</p>
-          <p>営業チームなら質問を聴き返す練習、広報チームなら取材と記事づくり、管理職なら部下が話しやすい会議の進行を、AIの実習に組み合わせます。</p>
-          <details class="practice-detail"><summary>笑いと対話を取り入れた研修の一例</summary><p>お笑い芸人の即興をヒントに、二人一組で相手の話を受けて続きをつくります。次は若手が聞き手になり、ベテランの仕事の面白さを一分で紹介。思わず笑った一言から、自分たちの会社らしさを探ります。芸人や地域の若者との交流回は、ご希望に合わせて企画します。</p></details>
-          <a class="text-link" href="/members#education">教育・研修の担当者を見る <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section id="services" class="account account-work" aria-labelledby="services-title">
+        <div class="account-inner container">
+          <div class="account-text">
+            <p class="ink-label">記録と引き継ぎを担う職場なら</p>
+            <h2 id="services-title">記録を終えたら、<br>もう一度、話を聴ける。</h2>
+            <p>夕方、支援員はメモを清書し、同じ内容を引き継ぎ帳に転記する。同僚はその長い文章から「次の担当者がすること」を探す。まず二人の仕事を並べ、同じことを書いている箇所を見つけます。</p>
+            <p>共有してよい情報を決め、AIは下書きを担当。職員は事実と次の行動を確認して引き継ぎます。生まれた時間を利用者と話す時間に戻せたか、一週間後にチームで確かめます。</p>
+            <details class="story-detail"><summary>AI顧問・AI研修・開発でできること</summary>
+              <p>AI顧問と一つの業務を選び、研修では自社の書式を使って出力の確認を練習します。部署間の二重入力が残るときは、受託開発で既存システムとの連携を検討。農業や製造業など、人が設備の状態を記録している現場では、IoT開発でセンサーから情報を集める方法も試せます。</p>
+            </details>
+            <a class="ink-link" href="/#consultation">自社の業務の流れを相談する <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="sample sample-note">
+            <figcaption>次の担当者が受け取るもの <span>記入例</span></figcaption>
+            <div class="memo-paper"><p class="memo-title">今日の引き継ぎ</p>
+              <dl><div><dt>本人の希望</dt><dd>「明日も庭に出たい」</dd></div><div><dt>今日の様子</dt><dd>午後、職員と中庭を散歩した。</dd></div><div><dt>次にすること</dt><dd>朝、ご本人に散歩の希望を聞く。</dd></div></dl>
+              <div class="memo-check"><span aria-hidden="true">✓</span> 職員が内容を確認して共有</div>
+            </div>
+          </figure>
         </div>
-      </article>
-      <div class="practice-invite"><p>最初の面談では、最近職場で困った場面を一つお聞かせください。そこから御社の研修計画をつくります。</p><a class="text-link" href="/#consultation">研修・顧問について相談する <span aria-hidden="true">↗</span></a></div>
-    </section>
+      </section>
 
-    <section id="marketing" class="section container" aria-labelledby="marketing-title">
-      <div class="section-heading">
-        <h2 id="marketing-title">マーケティング支援</h2>
-        <p>「うちの商品を、必要な人にどう届けよう？」というご相談から。<br>ホームページの制作、検索対策、SNSの立ち上げを、必要なところからお手伝いします。</p>
-      </div>
-      <div class="services-grid">
-        <article class="service-card">
-          <h3>HP制作</h3>
-          <p class="service-description">会社案内やサービス紹介サイトを新規制作・リニューアルします。社員への取材をもとに文章と写真を整え、スマートフォンで商品を知り、問い合わせや予約まで進めるページをつくります。</p>
-        </article>
-        <article class="service-card">
-          <h3>SEO対策</h3>
-          <p class="service-description">お客さまが地域名や商品名で検索したときに見つけてもらえるよう、ページの見出しや構成を見直します。実際の検索語とサイトへの訪問状況を確認し、次に充実させる記事を決めます。</p>
-        </article>
-        <article class="service-card">
-          <h3>AIO対策</h3>
-          <p class="service-description">AI検索でも事業内容が正確に伝わるよう、サービスの対象地域、料金、実例を公式サイトに整理します。営業担当がよく受ける質問をFAQにし、回答の根拠や更新日を明示します。</p>
-        </article>
-        <article class="service-card">
-          <h3>SNS構築支援</h3>
-          <p class="service-description">届けたい相手に合わせてInstagramやLINE公式アカウントなどの媒体を選び、開設・初期設定から支援します。プロフィール、最初の投稿、問い合わせ先を整え、社員が続けられる投稿計画を一緒につくります。</p>
-        </article>
-      </div>
-      <div class="business-next">
-        <p>例えば、職人の手仕事をSNSの短い動画で紹介し、興味を持った方を、製法や注文方法が分かる自社サイトへ案内します。</p>
-        <a class="text-link" href="/#consultation">マーケティング支援を相談する <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section id="services" class="services-section section" aria-labelledby="services-title">
-      <div class="container">
-        <div class="section-label"><span>OUR SERVICES</span><span>サービス</span></div>
-        <div class="section-heading"><h2 id="services-title">AIの導入とシステム開発</h2></div>
-        <div class="services-grid">
-          <article class="service-card"><div class="service-top"><span class="service-number">01</span><svg class="service-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 8h26v19H20l-8 6v-6H7z"/><path d="M13 15h14M13 21h8"/></svg></div><p class="eyebrow">AI ADVISORY</p><h3>AI顧問</h3><p class="service-description">「うちの仕事に、AIは使える？」から始める相談役。業務を整理し、導入の優先順位と進め方を一緒に考えます。</p><ul class="tags" aria-label="支援内容"><li>業務の見直し</li><li>導入計画</li><li>継続支援</li></ul></article>
-          <article class="service-card"><div class="service-top"><span class="service-number">02</span><svg class="service-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 15 16-8 16 8-16 8zM11 19v10c5 5 13 5 18 0V19M35 16v13"/></svg></div><p class="eyebrow">AI TRAINING</p><h3>AI研修</h3><p class="service-description">実際の仕事でAIの下書きをつくり、事実を確かめ、同僚に引き継ぐところまで練習します。<a class="service-people-link" href="#learning">自社向けの研修設計を見る</a></p><ul class="tags" aria-label="支援内容"><li>生成AIの基礎</li><li>業務での実践</li><li>人材育成</li></ul></article>
-          <article class="service-card"><div class="service-top"><span class="service-number">03</span><svg class="service-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="7" width="32" height="26" rx="2"/><path d="M4 13h32m-20 6-5 4 5 4m8-8 5 4-5 4"/></svg></div><p class="eyebrow">SYSTEM DEVELOPMENT</p><h3>受託開発</h3><p class="service-description">現場に合わせたアプリや業務システムを開発。必要な機能を見極め、試作品から運用まで、使いやすさを確かめながら進めます。</p><ul class="tags" aria-label="支援内容"><li>業務アプリ</li><li>AI連携</li><li>自動化</li></ul></article>
-          <article class="service-card"><div class="service-top"><span class="service-number">04</span><svg class="service-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="12" y="12" width="16" height="16" rx="2"/><path d="M17 12V5m6 7V5m-6 23v7m6-7v7M12 17H5m7 6H5m23-6h7m-7 6h7"/><rect x="17" y="17" width="6" height="6"/></svg></div><p class="eyebrow">IoT DEVELOPMENT</p><h3>IoT開発</h3><p class="service-description">センサーの情報とAIをつなぎ、現場の状態を見えるように。製造や農業などの確認作業を、より少ない負担で行える仕組みを考えます。</p><ul class="tags" aria-label="支援内容"><li>データ収集</li><li>状態の可視化</li><li>省力化</li></ul></article>
+      <section id="philosophy" class="account account-people" aria-labelledby="philosophy-title">
+        <div class="account-inner container">
+          <div class="account-text">
+            <p class="ink-label">会議を進める経営者・リーダーなら</p>
+            <h2 id="philosophy-title">黙っていた若手が、<br>会議の聞き手になる。</h2>
+            <p>会議で「何か意見は？」と聞くと、いつも同じ人が答える。そこで若手が聞き手になり、ベテランに「最近、お客さまのために手間をかけた仕事」を尋ねます。具体的な出来事なら、役職を越えて話せます。</p>
+            <p>社外の哲学顧問（Chief Philosophy Officer／CPO）が開く哲学カフェでは、出てきた話をもとに「私たちは、何に時間をかけたいのか」を考えます。決めたことを次の顧客対応で試し、判断に迷った場面を翌月持ち寄ります。</p>
+            <div id="learning" class="learning-in-story"><h3>御社の題材で組む社員研修</h3><p>教育工学の考え方を使い、仕事でできるようになりたい行動から練習を設計します。営業なら取材や提案、管理職なら部下の話を聴く練習を、AIの実習と組み合わせます。</p></div>
+            <details class="story-detail"><summary>笑いと若者の力を取り入れるには</summary><p>お笑い芸人との即興では、相手の一言を受けて話をつなぐ面白さを体験します。地域の若者が社員を取材して仕事の魅力を紹介する交流回も、ご希望に合わせて企画します。翌日の会議で試す進め方を一つ持ち帰ります。</p></details>
+            <a class="ink-link" href="/members#education">研修を一緒につくる人を知る <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="sample sample-dialogue">
+            <figcaption>哲学カフェから会議へ <span>対話の例</span></figcaption>
+            <dl class="voices"><div><dt>若手社員</dt><dd>「急いで返事をするのが、<br>いつも親切なんでしょうか」</dd></div><div><dt>先輩社員</dt><dd>「事情を聞いて初めて、<br>提案が変わることもあるよ」</dd></div></dl>
+            <p class="team-agreement"><b>翌日から試すこと</b>初めての相談では、提案を書く前に「一番困っていること」を一つ聞く。</p>
+          </figure>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section id="industries" class="section container" aria-labelledby="industries-title">
-      <div class="section-label"><span>BUSINESS POSSIBILITIES</span><span>企業・農林業へのAI活用</span></div>
-      <div class="section-heading"><h2 id="industries-title">日々の仕事から、<br>島根の基幹産業まで。</h2><p>まずは、一つの困りごとから。<br>現場の知恵とデータを活かす方法を、一緒に考えます。</p></div>
-      <p class="possibility-note">これから取り組む活用例｜業務やデータの状況に応じて、実現方法を検討します。</p>
-      <div class="industry-grid">
-        <article class="industry-card"><p class="eyebrow">BUSINESS</p><h3>企業の業務・営業</h3><p class="industry-aim">人が力を注ぐべき仕事に、時間を。</p><ul><li>議事録・報告書・提案書の作成支援</li><li>社内資料を探せるAIの相談窓口</li><li>商品やサービスの魅力を伝える発信支援</li></ul></article>
-        <article class="industry-card"><p class="eyebrow">AGRICULTURE</p><h3>農業</h3><p class="industry-aim">経験を共有し、営農の負担を軽く。</p><ul><li>音声入力による作業日誌の記録・整理</li><li>栽培記録やセンサー情報の見える化</li><li>熟練者の工夫を、次の担い手が学べる資料に</li></ul></article>
-        <article class="industry-card"><p class="eyebrow">FORESTRY</p><h3>林業</h3><p class="industry-aim">山の情報と、現場の知恵をつなぐ。</p><ul><li>現場写真・作業記録の整理と報告支援</li><li>森林情報や過去の施業記録の検索支援</li><li>作業手順や技術を共有する教材づくり</li></ul></article>
-      </div>
-      <div class="business-next"><p>「どの業務から始めれば、効果が見えそうか？」<br>現場の負担と費用を整理し、試す範囲を決めるところから。</p><a class="text-link" href="/#consultation">自社のAI活用を相談する <span aria-hidden="true">↗</span></a></div>
+    <section id="industries" class="industry-reading container" aria-labelledby="industries-title">
+      <div><p class="ink-label">農業・林業の現場へ</p><h2 id="industries-title">経験を、次の人が<br>使える形に。</h2></div>
+      <div><p>農園なら、ベテランが収穫時期を見分ける瞬間に、見たものと判断の理由を音声で残す。林業なら、作業の前後で撮った写真に「次に確かめる場所」を添える。記録を教材や申し送りに変えれば、経験の浅い人も、翌日に何を見るかを決められます。</p>
+        <a class="ink-link" href="/projects#robotics">地域の仕事とロボットの構想へ <span aria-hidden="true">→</span></a></div>
     </section>
+    <aside class="last-invite"><div class="container"><div><p class="ink-label">無料相談</p><h2>昨日、仕事で困ったことを一つ。</h2><p>「また同じことを入力した」「商品の伝え方に迷った」。そこから、最初に変える仕事を一緒に選びます。</p></div><a class="ink-button" href="/#consultation">自社のことを相談する <span aria-hidden="true">→</span></a></div></aside>
   </main>
 
   <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>少人数で豊かに暮らす未来を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a></div></div></div></footer>
