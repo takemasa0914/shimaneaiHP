@@ -43,3 +43,50 @@
   .partners-inner { grid-template-columns: 1.25fr 1fr; }
   .partners-label { grid-column: 1 / -1; }
 }
+
+.future-section {
+  background: #f2f5f4;
+  border-bottom: 1px solid #dce4ea;
+  padding-block: clamp(54px, 7vw, 105px);
+}
+.future-layout, .practice-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(30px, 6vw, 95px);
+}
+.future-year {
+  color: #315b6c;
+  font: 500 clamp(3.8rem, 8vw, 7.3rem)/1 var(--latin);
+  letter-spacing: -.065em;
+  margin-bottom: 18px;
+}
+.future-heading h2, .practice-section h2 {
+  font-size: clamp(1.65rem, 3.2vw, 3.1rem);
+  letter-spacing: -.045em;
+  line-height: 1.42;
+}
+.future-story, .practice-body, .practice-invite { line-height: 1.95; }
+.future-story p + p, .practice-body p + p { margin-top: .9em; }
+.future-story .text-link, .practice-body .text-link { margin-top: 16px; }
+.practice-section { padding-block: clamp(44px, 6vw, 90px); }
+.practice-section h2 { margin-bottom: clamp(26px, 4vw, 52px); }
+.practice-row { padding-block: clamp(28px, 3.8vw, 55px); border-top: 1px solid #c9d5db; }
+.practice-label { color: #44697a; font: 650 .76rem/1.5 var(--latin); letter-spacing: .14em; margin-bottom: 9px; }
+.practice-row h3 { font-size: clamp(1.4rem, 2.3vw, 2.15rem); line-height: 1.5; }
+.practice-row h3 span { display: block; margin-top: 6px; font-size: .95rem; color: #425e74; font-weight: 550; }
+.practice-detail { margin-top: 18px; border-left: 2px solid #a58740; padding-left: 15px; }
+.practice-detail summary { cursor: pointer; font-weight: 650; }
+.practice-detail[open] p { margin-top: 7px; }
+.practice-invite { padding: 22px clamp(16px, 3vw, 36px); background: #eff3f4; display: flex; gap: 14px 30px; align-items: center; justify-content: space-between; }
+.practice-invite .text-link { flex: none; }
+.future-section, .practice-row { scroll-margin-top: 90px; }
+@media (max-width: 760px) {
+  .future-layout, .practice-row { grid-template-columns: 1fr; gap: 18px; }
+  .future-year { margin-bottom: 10px; }
+  .practice-invite { display: block; }
+  .practice-invite .text-link { margin-top: 10px; }
+}
+@media (max-width: 390px) {
+  .frontier-preview .frontier-links { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  .frontier-preview .frontier-link { width: 100%; min-width: 0; aspect-ratio: auto; }
+}
