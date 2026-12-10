@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="/pages.css">
   <link rel="stylesheet" href="/journal.css">
   <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="/voyage.css">
+  <script src="/voyage.js" defer></script>
 </head>
 <body id="top" data-page="services">
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -47,20 +49,16 @@
         <div class="chapter-copy">
           <nav class="chapter-crumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">／</span><span aria-current="page">業務内容</span></nav>
           <p class="ink-label">業務内容</p>
-          <h1>あなたの会社の、<br>明日の話。</h1><p class="chapter-deck">2027年を分岐点に、会社の変わり方を一緒に考えます。記録が早く終わったら、誰のためにその時間を使うのか。その使い道を誰が決めるのか。三つの職場の物語を通して、毎日の仕事から会社の判断のしかたまで見直します。</p>
+          <h1>あなたの会社の、<br>明日の話。</h1><p class="chapter-deck">あなたの仕事から、AIで生まれた時間の使い道を考えます。</p>
         </div>
         <figure class="chapter-plate"><img src="/assets/workshop-story.webp" alt="工房で器の釉薬を見せる作り手と、スマートフォンで撮影するスタッフのイメージ" fetchpriority="high"><figcaption>ものづくりの現場を描いたイメージ（AI生成）</figcaption></figure>
       </div>
     </header>
     
-    <div id="practice-title" class="service-route container"><nav class="reading-choices" aria-label="職場の悩みから読み進める">
-          <a href="#marketing"><span>集客・広報</span><strong>商品の良さが伝わらない</strong><b aria-hidden="true">↘</b></a>
-          <a href="#services"><span>業務・引き継ぎ</span><strong>記録に追われている</strong><b aria-hidden="true">↘</b></a>
-          <a href="#philosophy"><span>人材育成・組織</span><strong>会議で本音が出ない</strong><b aria-hidden="true">↘</b></a>
-        </nav></div>
+    <p id="practice-title" class="v-wrap v-introlabel">職場から選ぶ支援の物語</p>
 
-    <div class="narratives">
-      <section id="marketing" class="account account-market" aria-labelledby="marketing-title">
+    <div class="v-wrap v-archive">
+      <details class="v-fold" id="marketing"><summary><span><small>HP制作・SEO・AIO・SNS構築支援</small><strong>器の写真を見た人が、初めて注文する。</strong></span></summary><div class="v-fold-body"><section class="account account-market" aria-labelledby="marketing-title">
         <div class="account-inner container">
           <div class="account-text">
             <p class="ink-label">工房の広報担当になったら</p>
@@ -87,9 +85,9 @@
             </ol>
           </figure>
         </div>
-      </section>
+      </section></div></details>
 
-      <section id="services" class="account account-work" aria-labelledby="services-title">
+      <details class="v-fold" id="services"><summary><span><small>AI研修・AI顧問・業務開発</small><strong>記録が終わり、もう一度、話を聴ける。</strong></span></summary><div class="v-fold-body"><section class="account account-work" aria-labelledby="services-title">
         <div class="account-inner container">
           <div class="account-text">
             <p class="ink-label">記録と引き継ぎを担う職場なら</p>
@@ -109,9 +107,9 @@
             </div>
           </figure>
         </div>
-      </section>
+      </section></div></details>
 
-      <section id="philosophy" class="account account-people" aria-labelledby="philosophy-title">
+      <details class="v-fold" id="philosophy"><summary><span><small>哲学顧問（CPO）・社員研修</small><strong>黙っていた若手が、会議の聞き手になる。</strong></span></summary><div class="v-fold-body"><section class="account account-people" aria-labelledby="philosophy-title">
         <div class="account-inner container">
           <div class="account-text">
             <p class="ink-label">会議を進める経営者・リーダーなら</p>
@@ -128,17 +126,17 @@
             <p class="team-agreement"><b>翌日から試すこと</b>初めての相談では、提案を書く前に「一番困っていること」を一つ聞く。</p>
           </figure>
         </div>
-      </section>
+      </section></div></details>
     </div>
 
-    <section id="industries" class="industry-reading container" aria-labelledby="industries-title">
+    <details class="v-fold" id="industries"><summary><span><small>農業・林業</small><strong>ベテランの経験が、次の人の手に渡る。</strong></span></summary><div class="v-fold-body"><section class="industry-reading container" aria-labelledby="industries-title">
       <div><p class="ink-label">農業・林業の現場へ</p><h2 id="industries-title">経験を、次の人が<br>使える形に。</h2></div>
       <div><p>農園なら、ベテランが収穫時期を見分ける瞬間に、見たものと判断の理由を音声で残す。林業なら、作業の前後で撮った写真に「次に確かめる場所」を添える。記録を教材や申し送りに変えれば、経験の浅い人も、翌日に何を見るかを決められます。</p>
         <a class="ink-link" href="/projects#robotics">地域の仕事とロボットの構想へ <span aria-hidden="true">→</span></a></div>
-    </section>
+    </section></div></details>
     <aside class="last-invite"><div class="container"><div><p class="ink-label">無料相談</p><h2>昨日、仕事で困ったことを一つ。</h2><p>「また同じことを入力した」「商品の伝え方に迷った」。そこから、最初に変える仕事を一緒に選びます。</p></div><a class="ink-button" href="/#consultation">自社のことを相談する <span aria-hidden="true">→</span></a></div></aside>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>少人数で豊かに暮らす未来を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a></div></div></div></footer>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>次の1000年の物語を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a></div></div></div></footer>
 </body>
 </html>

@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="/pages.css">
   <link rel="stylesheet" href="/journal.css">
   <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="/voyage.css">
+  <script src="/voyage.js" defer></script>
 </head>
 <body id="top" data-page="members">
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -47,27 +49,27 @@
         <div class="chapter-copy">
           <nav class="chapter-crumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">／</span><span aria-current="page">メンバー</span></nav>
           <p class="ink-label">メンバー</p>
-          <h1>一緒に考えるのは、<br>こんな人たちです。</h1><p class="chapter-deck">島根への愛を持ち寄る仲間たちです。お寺で人の話を聴いてきた人、学校で問いを育ててきた人、笑いの舞台と飲食店を知る人。それぞれの経験が、別の町で働く誰かの力になる。そんな出会いを県内全域に広げていきます。</p>
+          <h1>島根で出会う、<br>私たちの仲間。</h1><p class="chapter-deck">邑南町の寺子屋から、教育、笑い、研究の仲間が集まりました。</p>
         </div>
         <figure class="chapter-plate"><img src="/assets/masafumi-takeda.jpg" alt="ShimaneAI代表の武田正文" fetchpriority="high"><figcaption>武田 正文 ／ ShimaneAI代表・高善寺住職</figcaption></figure>
       </div>
     </header>
-    <div class="chapter-index"><div class="container"><nav class="page-jumps" aria-label="メンバーのページ内メニュー"><a href="#takeda-name">武田 正文</a><a href="#kobayashi">小林 圭介</a><a href="#okumura">奥村 隼也</a><a href="#hitsuwari-name">櫃割 仁平</a><a href="#yanahama-name">柳浜 万里（顧問）</a></nav></div></div>
+    
 
-    <section id="team" class="section container" aria-labelledby="team-title">
-      <div class="section-label"><span>OUR TEAM</span><span>メンバー</span></div>
-      <div class="section-heading"><h2 id="team-title">寺子屋から、<br>島根の未来へ。</h2><p>邑南町・高善寺の寺子屋で学んだ若者たちが、<br class="desktop-break">島根のために立ち上がりました。<br>地域で育ったつながりを、これからの挑戦へ。</p></div>
-      <div class="team-story"><p>チームには、HiroshimAI主催のハッカソンに出場した大学生も参加しています。HiroshimAIの経験とノウハウを吸収しながら、地域を知る視点と新しい技術を組み合わせ、島根の働き方をアップデートします。</p><p>ここで育った若者が、地域の企業とともに挑戦し、その経験を次の子どもたちへ返していく。寺子屋から生まれたご縁を、島根の未来につなげていきます。</p></div>
-      <article class="person-profile founder-story" aria-labelledby="takeda-name">
+    <section id="team" class="v-wrap v-team" aria-labelledby="team-title">
+      
+      <h2 id="team-title">運営・研究</h2>
+      
+      <details class="v-fold"><summary><span><small>代表・高善寺住職・臨床心理士</small><strong>武田 正文</strong></span></summary><div class="v-fold-body"><article class="person-profile founder-story" aria-labelledby="takeda-name">
         <div class="founder-question"><p class="ink-label">代表が大切にする問い</p><p>AIを使ったその先に、<br>誰と過ごす時間を<br>増やしたいですか。</p></div>
         <div class="person-copy"><p class="eyebrow">ShimaneAI 代表</p><h3 id="takeda-name">武田 正文</h3><p class="person-location">島根県邑南町</p>
           <p>浄土真宗本願寺派 高善寺住職。臨床心理士・公認心理師。邑南町教育委員。</p>
           <p>山陰中央新報で「教えの庭から」のコラムを執筆中。広島大学客員講師として臨床心理学に携わるほか、叡啓大学研究員としてWebマーケティング・AIを研究している。</p>
           <dl class="person-roles"><div><dt>寺院・資格</dt><dd>浄土真宗本願寺派 高善寺住職<br>臨床心理士・公認心理師</dd></div><div><dt>教育・研究</dt><dd>邑南町教育委員<br>広島大学客員講師（臨床心理学）<br>叡啓大学研究員（Webマーケティング、AI）</dd></div><div><dt>執筆</dt><dd>山陰中央新報「教えの庭から」</dd></div></dl>
         </div>
-      </article>
-      <div class="research-heading"><p class="eyebrow">RESEARCH COLLABORATOR</p><h3>共同研究者</h3></div>
-      <article class="person-profile researcher-profile" aria-labelledby="hitsuwari-name">
+      </article></div></details>
+      
+      <details class="v-fold"><summary><span><small>共同研究者・実験心理学</small><strong>櫃割 仁平</strong></span></summary><div class="v-fold-body"><article class="person-profile researcher-profile" aria-labelledby="hitsuwari-name">
         <img class="person-photo" src="/assets/jinpei-hitsuwari.jpg" alt="櫃割仁平" width="871" height="871" loading="lazy" decoding="async">
         <div class="person-copy"><p class="eyebrow">EXPERIMENTAL PSYCHOLOGY · EMPIRICAL AESTHETICS</p><h3 id="hitsuwari-name">櫃割 仁平</h3><p class="person-location">ひつわり じんぺい</p>
           <p class="person-affiliation">ヘルムートシュミット大学、関西大学研究員<br>日本学術振興会特別研究員PD</p>
@@ -75,9 +77,9 @@
           <p>美や感動のメカニズムに興味を持ち、特に俳句やいけばなといった日本文化を題材に、心理調査・実験、脳機能計測などを行っている。現在は、美の普遍性や文化差を検討するため、ドイツにて比較研究を行っている。</p>
           <p>日本学術振興会第14回育志賞、令和5年京都大学総長賞を受賞。ポッドキャストプラットフォームVoicyにて、毎日心理学に関する研究の話を発信中。</p>
         </div>
-      </article>
-      <div class="research-heading"><p class="eyebrow">ADVISOR</p><h3>顧問</h3></div>
-      <article class="person-profile researcher-profile advisor-profile" aria-labelledby="yanahama-name">
+      </article></div></details>
+      
+      <details class="v-fold"><summary><span><small>顧問・Nyx Foundation 共同創業者</small><strong>柳浜 万里</strong></span></summary><div class="v-fold-body"><article class="person-profile researcher-profile advisor-profile" aria-labelledby="yanahama-name">
         <figure class="advisor-portrait"><img class="person-photo" src="/assets/banri-yanahama.png" alt="柳浜万里" width="1365" height="1365" loading="lazy" decoding="async"><figcaption>写真提供元：<a href="https://nyx.foundation/#members">Nyx Foundation</a></figcaption></figure>
         <div class="person-copy"><p class="eyebrow">ShimaneAI 顧問</p><h3 id="yanahama-name">柳浜 万里</h3><p class="person-location">やなはま ばんり / Banri Yanahama</p>
           <p class="person-affiliation">Nyx Foundation 共同創業者・研究者</p>
@@ -86,17 +88,14 @@
           <dl class="person-roles"><div><dt>専門</dt><dd>形式検証（Lean）・AIエージェント・耐量子暗号</dd></div><div><dt>研究</dt><dd><a href="https://arxiv.org/abs/2604.16347">Lean Atlas 共著論文（2026年・プレプリント）</a><br>人とAIが協働する形式化のための証明環境を提案。</dd></div><div><dt>学会発表</dt><dd><a href="https://conf.researchr.org/details/fm-2026/fm-2026-workshop--aipv/35/Lean-Atlas-An-Integrated-Proof-Environment-for-Scalable-Human-AI-Collaborative-Forma">FM 2026併設 AIPVワークショップ</a>のLean Atlas発表に共著者として掲載。<br><a href="https://cy2sec.comm.eng.osaka-u.ac.jp/miyaji-lab/event/cans2025/posters/">CANS 2025 ポスター発表</a>：AIエージェントによる暗号プロトコルのLean形式検証の自動化。</dd></div></dl>
           <div class="educator-links"><a href="https://nyx.foundation/#members">Nyx Foundationの公式プロフィール・実績</a><a href="https://www.wantedly.com/companies/codefox/post_articles/540541">CodeFox掲載の本人インタビュー</a></div>
         </div>
-      </article>
+      </article></div></details>
       <a class="team-source" href="https://www.hiroshimai.co.jp/news/20260904-db7332c4" target="_blank" rel="noopener noreferrer">HiroshimAIの学生向けハッカソンについて <span aria-hidden="true">↗</span></a>
-    </section>
+    <details class="v-line"><summary>寺子屋から始まったチーム</summary><div class="team-story"><p>チームには、HiroshimAI主催のハッカソンに出場した大学生も参加しています。HiroshimAIの経験とノウハウを吸収しながら、地域を知る視点と新しい技術を組み合わせ、島根の働き方をアップデートします。</p><p>ここで育った若者が、地域の企業とともに挑戦し、その経験を次の子どもたちへ返していく。寺子屋から生まれたご縁を、島根の未来につなげていきます。</p></div></details></section>
 
-    <section id="education" class="education section container" aria-labelledby="education-title">
-      <div class="education-heading">
-        <div><p class="section-en" lang="en">Education &amp; Training</p><h2 id="education-title">教育・研修</h2></div>
-        <p>生徒が自分の問いを見つける授業から、社員が初めてAIに仕事を頼む日まで。<br class="wide-only">教育と実演、それぞれの経験を持つ二人が学びを支えます。</p>
-      </div>
-      <div class="educator-grid">
-        <article id="kobayashi" class="educator" aria-labelledby="kobayashi-name">
+    <section id="education" class="v-wrap v-team" aria-labelledby="education-title">
+      <h2 id="education-title">教育・研修</h2>
+      <div class="v-team-list">
+        <details class="v-fold" id="kobayashi"><summary><span><small>教育プログラムデザイナー</small><strong>小林 圭介</strong></span></summary><div class="v-fold-body"><article class="educator" aria-labelledby="kobayashi-name">
           <div class="educator-intro">
             <figure class="portrait"><a href="https://shimane-ryugaku.jp/archives/teacher_cn/1039/" aria-label="しまね留学で小林圭介さんの写真とインタビューを見る"><img src="https://shimane-ryugaku.jp/wp-content/uploads/2023/12/0B5A8828-s-e1702261144211.jpg" alt="小林圭介さん" width="320" height="320" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>写真出典：しまね留学</figcaption></figure>
             <div><p class="educator-role">教育部門 協力者</p><h3 id="kobayashi-name">小林 圭介</h3><p class="latin-name" lang="en">Keisuke Kobayashi</p><p class="affiliation">合同会社Wonder BRIDGES</p></div>
@@ -106,8 +105,8 @@
           <p>先生が授業を設計する場面と、生徒が問いを深める場面。その両方を手がかりに、教育プログラムとAIを設計。校務、進路支援、広報、人材育成にも取り組んでいる。</p>
           <div class="educator-links"><a href="https://shimane-ryugaku.jp/archives/teacher_cn/1039/">しまね留学の本人インタビュー</a><a href="https://www.mext.go.jp/content/20230601-mxt_koukou02-000029972_25.pdf#page=27">矢上高校の探究学習・実践報告（PDF）</a></div>
           <a class="educator-action" href="#kobayashi-works">小林さんの開発実績を見る</a>
-        </article>
-        <article id="okumura" class="educator" aria-labelledby="okumura-name">
+        </article></div></details>
+        <details class="v-fold" id="okumura"><summary><span><small>AI研修講師・島根県住みます芸人</small><strong>奥村 隼也</strong></span></summary><div class="v-fold-body"><article class="educator" aria-labelledby="okumura-name">
           <div class="educator-intro">
             <figure class="portrait portrait-okumura"><a href="https://hiroshima.yoshimoto.co.jp/profile/" aria-label="広島よしもとで奥村隼也さんの公式写真を見る"><img src="https://hiroshima.yoshimoto.co.jp/.assets/32%E3%80%90%E5%B3%B6%E6%A0%B9%E7%9C%8C%E3%80%91%E5%A5%A5%E6%9D%91%E6%BA%96%E4%B9%9F.jpg" alt="奥村隼也さん" width="320" height="320" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>写真出典：広島よしもと</figcaption></figure>
             <div><p class="educator-role">AI研修講師</p><h3 id="okumura-name">奥村 隼也</h3><p class="latin-name" lang="en">Junya Okumura</p><p class="affiliation">株式会社HAYABUSA 代表取締役／島根県住みます芸人</p></div>
@@ -126,9 +125,9 @@
             <div><dt>AIでの資料制作<span class="work-state">実務で活用中</span></dt><dd>事業計画書、銀行に提出する資料、高校の授業で使うスライドの制作にAIを活用している。</dd></div>
           </dl></details>
           <a class="educator-action" href="/#consultation">AIエージェント研修を相談する</a>
-        </article>
+        </article></div></details>
       </div>
-      <div id="kobayashi-works" class="work-collection">
+      <details class="v-fold" id="kobayashi-works"><summary><span><small>教材・Webアプリ</small><strong>小林圭介の制作・開発実績</strong></span></summary><div class="v-fold-body"><div class="work-collection">
         <div class="work-intro"><p class="section-en" lang="en">Application portfolio</p><h3>小林圭介の<br class="wide-only">制作・開発実績</h3>
           <p>探究学習・PBLの教材設計から、現場の課題分析、要件定義、対話設計、試作まで。生成AI、Google Apps Script、Next.js、Supabaseなどを活用しています。</p>
           <a class="work-contact" href="/#consultation">探究学習・教育DXを相談する</a>
@@ -167,10 +166,10 @@
               </dl>
             </details>
         </div>
-      </div>
+      </div></div></details>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>少人数で豊かに暮らす未来を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a></div></div></div></footer>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>次の1000年の物語を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/members">メンバー</a></div></div></div></footer>
 </body>
 </html>
