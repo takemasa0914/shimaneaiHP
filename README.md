@@ -8,6 +8,11 @@
 - `dist/services.html`（`/services`）：業務内容と業種別の活用例
 - `dist/members.html`（`/members`）：代表・共同研究者・教育部門の協力者・研修講師の紹介と開発実績
 - `dist/projects.html`（`/projects`）：プロジェクト、ハッカソン、文化・学び・地域連携
+- `dist/blog.html`（`/blog`）：ブログの記事一覧
+- `dist/blog/<slug>.html`（`/blog/<slug>`）：各記事のページ。第1回は `/blog/ai-adoption-shimane`
+- `dist/blog/posts.json`：記事の一覧データ（トップのブログ欄と `/blog` の記事カードの元データ）
+- `dist/blog.css`：ブログ欄・記事ページの見た目
+- `scripts/build-blog.mjs`：記事カードの生成・検証（追加パッケージ不要）
 - `dist/pages.css`：関連企業のリンク、下層ページの見出しとナビゲーション
 - `dist/styles.css`：レスポンシブレイアウトとスクロール演出
 - `dist/script.js`：ナビゲーション、表示アニメーション、視差効果、相談先の接続
@@ -15,7 +20,7 @@
 - `dist/assets/`：写真とアイコン
 - `vercel.json`：Vercel用の静的サイト設定
 
-追加パッケージやビルド処理は不要です。Vercelの出力ディレクトリは `dist` です。
+サイトの公開にビルド処理は不要です（記事カードの更新だけ、下記のスクリプトを手元で実行します）。Vercelの出力ディレクトリは `dist` です。
 
 ## 無料相談の受付先
 
@@ -44,3 +49,13 @@ GitHub `takemasa0914/shimaneaiHP` の `main` が、Vercelの既存プロジェ�
 HiroshimAIの実績はShimaneAI自身の実績と区別し、公式サイトの出典を添えています。ハッカソンは2026年12月の開催予定として掲載しています。
 
 写真は島根県吉賀町・大井谷の棚田（full moon69 / Wikimedia Commons、CC BY 3.0）。ページ末尾に写真の出典、ライセンス、表示上の変更を記載しています。
+
+## ブログの記事を追加する
+
+1. 既存の記事（例：`dist/blog/ai-adoption-shimane.html`）を複製して `dist/blog/<slug>.html` を作り、本文を書き換えます。
+2. 記事の画像を `dist/assets/blog/` に置きます。
+3. `dist/blog/posts.json` に記事を1件追加します（`slug`・`title`・`date`（YYYY-MM-DD）・`category`・`excerpt`・`image`・`imageWidth`・`imageHeight`・`imageAlt`）。
+4. `node scripts/build-blog.mjs` を実行すると、トップのブログ欄（新しい順に最大3件）と `/blog`（全件）の記事カードが更新されます。
+5. `node scripts/build-blog.mjs --check` で、記事ページ・画像の有無とカードの更新漏れを確認できます。
+
+記事には、実在しない事例や裏付けのない数値・成果を載せないでください。説明用の例は「説明用の架空例」と明記します。

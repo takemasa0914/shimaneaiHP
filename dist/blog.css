@@ -1,0 +1,64 @@
+/* ブログ（一覧・記事・トップの記事カード）。既存の journal.css / voyage.css の色と書体を引き継ぐ。 */
+.desktop-nav a[aria-current="true"]::after { transform: scaleX(1); }
+.mobile-nav a[aria-current="true"] { font-weight: 750; color: #072342; }
+
+/* 記事カード（トップ・一覧共通） */
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: clamp(18px, 2.4vw, 32px); }
+.blog-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--v-rule); border-top: 3px solid #66958a; border-radius: 4px; overflow: hidden; }
+.blog-card-thumb { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #f7f7f2; border-bottom: 1px solid var(--v-rule); }
+.blog-card-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .35s ease; }
+.blog-card:hover .blog-card-thumb img { transform: scale(1.03); }
+.blog-card-body { display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1; }
+.blog-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: .78rem; color: var(--v-muted); }
+.blog-badge { display: inline-block; padding: 1px 11px; font-size: .75rem; font-weight: 700; line-height: 1.7; color: #fff; background: var(--ink-blue, #092944); border-radius: 100px; }
+.blog-card h3 { text-wrap: balance; font: 600 clamp(1.15rem, 1.7vw, 1.4rem)/1.5 var(--v-serif); letter-spacing: -.03em; color: var(--v-ink); }
+.blog-card h3 a:hover { color: #256570; text-decoration: underline; text-underline-offset: .2em; }
+.blog-card-excerpt { font-size: .9rem; line-height: 1.85; color: #3f575f; }
+.blog-card-link { margin-top: auto; padding-top: 4px; font-size: .88rem; font-weight: 700; color: var(--ink-blue, #092944); }
+.blog-card-link:hover { color: #256570; }
+.blog-list-section { padding-block: clamp(36px, 5vw, 76px); }
+
+/* トップのブログ欄 */
+.v-blog { padding-block: clamp(54px, 6.5vw, 100px); border-top: 1px solid var(--v-rule); }
+.v-blog h2 { margin: 12px 0 clamp(20px, 2.5vw, 34px); color: var(--v-ink); font-family: var(--v-serif); font-size: clamp(1.9rem, 3.5vw, 3.3rem); line-height: 1.43; font-weight: 600; letter-spacing: -.055em; }
+.v-blog-more { margin-top: clamp(20px, 2.5vw, 34px); }
+
+/* 一覧・記事の見出し帯 */
+.article-head { background: #e6edeb; padding-block: clamp(28px, 4vw, 64px); }
+.article-head h1 { font-size: clamp(2rem, 4.2vw, 3.9rem); line-height: 1.35; letter-spacing: -.06em; margin: 13px 0 14px; color: var(--ink-blue, #092944); }
+.article-head .chapter-crumb { margin-bottom: clamp(18px, 2.8vw, 40px); }
+.article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 16px; font-size: .84rem; color: #425b64; }
+
+/* 記事本文 */
+.article-body { width: min(88%, 760px); margin-inline: auto; padding-block: clamp(30px, 4.5vw, 64px) clamp(34px, 5vw, 70px); color: #223c47; }
+.article-section { padding-block: clamp(18px, 2.4vw, 30px); scroll-margin-top: 90px; }
+.article-section h2 { font: 600 clamp(1.4rem, 2.5vw, 2rem)/1.5 var(--v-serif); letter-spacing: -.04em; color: var(--ink-blue, #092944); margin-bottom: 14px; }
+.article-section p { line-height: 2; }
+.article-section p + p, .article-section p + .article-list, .article-section .article-list + p, .article-section p + .prompt-example, .article-section .prompt-example + p { margin-top: 14px; }
+.article-list { margin: 12px 0 0; padding-left: 1.4em; list-style: disc; line-height: 1.95; }
+.article-list li + li { margin-top: 3px; }
+.article-list li::marker { color: #66958a; }
+.article-step { border-top: 1px solid var(--v-rule); }
+.step-no { font: 700 .76rem/1.5 var(--latin); letter-spacing: .16em; color: #8a6d1d; margin-bottom: 4px; }
+.article-note { padding: 14px 18px; background: #f3efe0; border-left: 3px solid var(--gold-line, #b49850); font-size: .92rem; margin-top: 18px; }
+.article-figure { margin: clamp(14px, 2.5vw, 30px) auto; max-width: 560px; }
+.article-figure img { border: 1px solid var(--v-rule); border-radius: 4px; background: #f7f7f2; }
+.article-figure figcaption { margin-top: 8px; font-size: .78rem; line-height: 1.7; color: #4a6068; text-align: center; }
+.prompt-example { margin: 16px 0 0; padding: 16px 20px; background: #fffefa; border: 1px solid var(--v-rule); border-top: 4px solid #56837b; border-radius: 4px; }
+.prompt-label { font-size: .78rem; font-weight: 700; color: var(--sea, #255961); margin-bottom: 4px; }
+.prompt-example p:not(.prompt-label) { line-height: 1.9; font-weight: 600; }
+.inline-link { text-decoration: underline; text-underline-offset: .22em; color: #256570; font-weight: 600; }
+.step-index { margin-top: 22px; border: 1px solid var(--v-rule); border-radius: 4px; background: #fff; }
+.step-index ol { margin: 0; padding: 0; list-style: none; }
+.step-index li + li { border-top: 1px solid var(--v-rule); }
+.step-index a { display: grid; grid-template-columns: 2.1em auto 1fr; align-items: baseline; gap: 4px 10px; padding: 12px 16px; font-weight: 700; }
+.step-index a:hover { background: #e8eee9; }
+.step-index a span { font: 700 .95rem/1.5 var(--latin); color: #8a6d1d; }
+.step-index small { font-size: .84rem; font-weight: 400; color: var(--v-muted); }
+.article-cta .ink-button { text-align: center; }
+.article-back { padding-block: clamp(22px, 3vw, 40px); }
+@media (max-width: 760px) {
+  .last-invite > div { flex-direction: column; align-items: flex-start; }
+  .step-index a { grid-template-columns: 1.8em 1fr; }
+  .step-index small { grid-column: 2; }
+}
