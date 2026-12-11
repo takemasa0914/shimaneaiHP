@@ -233,3 +233,18 @@ body { color:var(--v-ink); background:var(--v-paper); }
  .talk-item figcaption { font-size:.68rem; }
 }
 #hamada-tourism.project-dispatch > summary > img { object-position:82% center; }
+
+/* Documentary photos retain the complete stage and projection screen. */
+.talk-item.report-talk { grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr); align-items:start; }
+.report-photos { display:grid; gap:12px; min-width:0; }
+.report-photos.spi-pair { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.report-photos figure { min-width:0; }
+.report-photos a { display:block; border-radius:6px; }
+.talk-item .report-photos img { display:block; width:100%; height:auto; border-radius:6px; }
+.talk-item .report-photos figcaption { font-size:.76rem; line-height:1.6; }
+@media(max-width:850px) {
+ .talk-item.report-talk { grid-template-columns:minmax(0,1fr); gap:14px; }
+}
+@media(max-width:480px) {
+ .report-photos.spi-pair { grid-template-columns:minmax(0,1fr); gap:12px; }
+}
