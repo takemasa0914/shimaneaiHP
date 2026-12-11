@@ -82,3 +82,22 @@
   });
   revealFragment(Boolean(location.hash));
 })();
+
+
+// Each directory row keeps its native disclosure when scripting is unavailable.
+document.querySelectorAll(".people-table").forEach(table => {
+  table.querySelectorAll("button[aria-controls]").forEach(button => {
+    const details = document.getElementById(button.getAttribute("aria-controls"));
+    function sync() {
+      button.setAttribute("aria-expanded", String(details.open));
+      button.textContent = details.open ? "−" : "＋";
+    }
+    button.addEventListener("click", () => {
+      details.open = !details.open;
+      sync();
+    });
+    details.addEventListener("toggle", sync);
+    sync();
+  });
+  table.classList.add("directory-ready");
+});
