@@ -1,5 +1,16 @@
 [
   {
+    "slug": "ai-talent-in-house",
+    "title": "AI人材は“採る”より“育てる”──中小企業が社内でAI人材を育てる3ステップ",
+    "date": "2026-12-16",
+    "category": "AI人材育成",
+    "excerpt": "AI人材は外から採るだけでなく、社内で育てられます。島根の中小企業向けに、「AI係」を決める、毎週15分共有する、くり返す仕事から1つずつAIへ、の3ステップと業種別の例、無料の公的支援を紹介します。",
+    "image": "/assets/blog/ai-talent-3steps.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": ""
+  },
+  {
     "slug": "ai-adoption-shimane",
     "title": "島根の中小企業向けAI導入ガイド",
     "date": "2026-12-12",
