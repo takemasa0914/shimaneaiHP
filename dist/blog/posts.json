@@ -1,5 +1,16 @@
 [
   {
+    "slug": "prevent-ai-hallucinations",
+    "title": "AIに「わからない」と言わせる一言──もっともらしい誤りを防ぐ3つの工夫と中小企業の確認ルール",
+    "date": "2026-12-18",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIが事実と異なる内容をそれらしく書いてしまう「ハルシネーション」。指示文に「不明なら不明と書いて」と添える工夫や、根拠の引用・人の確認ルールなど、島根の中小企業・自治体が安心してAIを使うための実践策を解説します。",
+    "image": "/assets/blog/prevent-ai-hallucinations.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": ""
+  },
+  {
     "slug": "ai-talent-in-house",
     "title": "AI人材は“採る”より“育てる”──中小企業が社内でAI人材を育てる3ステップ",
     "date": "2026-12-16",
