@@ -1,0 +1,206 @@
+/* Experience overlays. Everything below is scoped to the native dialog. */
+dialog.sf-lab {
+  --sfl-ink: #072342;
+  --sfl-muted: #415e72;
+  --sfl-sea: #086962;
+  --sfl-pale: #e5f4ef;
+  --sfl-line: #c5d6d9;
+  --sfl-paper: #fffefb;
+  --sfl-pad: clamp(22px, 4vw, 40px);
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border: 0;
+  border-radius: 18px;
+  padding: 0;
+  width: min(880px, calc(100vw - 36px));
+  max-width: none;
+  height: fit-content;
+  max-height: calc(100vh - 36px);
+  max-height: calc(100dvh - 36px);
+  background: var(--sfl-paper);
+  color: var(--sfl-ink);
+  color-scheme: light;
+  overscroll-behavior: contain;
+  overflow: auto;
+  text-align: left;
+  font: 500 16px/1.7 "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  letter-spacing: 0;
+  text-shadow: none;
+  box-shadow: 0 36px 100px -36px #021830b3;
+  scrollbar-width: thin;
+  scrollbar-color: #abbdc5 transparent;
+}
+.sf-lab::backdrop { background: #031c37b8; backdrop-filter: blur(9px); }
+.sf-lab[open] { animation: sfl-open .28s cubic-bezier(.21,.8,.25,1) both; }
+@keyframes sfl-open { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+.sf-lab, .sf-lab * { box-sizing: border-box; }
+.sf-lab [hidden] { display: none !important; }
+.sf-lab :is(h2, h3, p) { color: inherit; margin: 0; font: inherit; letter-spacing: inherit; }
+.sf-lab :is(button, select, textarea, summary) { font: inherit; color: inherit; margin: 0; letter-spacing: 0; }
+.sf-lab button {
+  background: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--sfl-line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  line-height: 1.35;
+  min-height: 44px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: color .16s, border-color .16s, background-color .16s;
+}
+.sf-lab button:disabled { opacity: .45; cursor: default; }
+.sf-lab :is(button, select, textarea, summary):focus-visible { outline: 3px solid #b97805; outline-offset: 2px; }
+.sf-lab .sfl-icon { display: block; flex: none; width: 19px; height: 19px; }
+.sf-lab .sfl-solid { color: white; background: var(--sfl-ink); border-color: var(--sfl-ink); min-height: 52px; }
+.sf-lab .sfl-page { padding: 8px var(--sfl-pad) 30px; }
+.sf-lab .sfl-heading {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  color: var(--sfl-sea);
+  font-weight: 700;
+  min-height: 62px;
+  background: var(--sfl-paper);
+  border-bottom: 1px solid var(--sfl-line);
+}
+.sf-lab .sfl-number { font: 700 13px/1.2 "Space Grotesk", Arial, sans-serif; letter-spacing: .13em; padding-right: 14px; border-right: 1px solid #92c1ba; }
+.sf-lab .sfl-close { border-radius: 50%; color: var(--sfl-ink); width: 44px; margin-left: auto; padding: 0; }
+.sf-lab .sfl-close .sfl-icon { width: 23px; height: 23px; }
+.sf-lab #sfl-title { margin: 20px 0 6px; font-weight: 750; font-size: clamp(23px, 3.7vw, 34px); line-height: 1.35; letter-spacing: -.03em; }
+.sf-lab #sfl-lead { color: var(--sfl-muted); font-size: 16px; line-height: 1.65; }
+.sf-lab .sfl-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(18px, 3.8vw, 40px); margin-top: 23px; align-items: center; }
+.sf-lab .sfl-more, .sf-lab .sfl-note { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--sfl-line); color: var(--sfl-muted); font-size: 14px; }
+.sf-lab .sfl-more summary { color: var(--sfl-sea); font-weight: 700; cursor: pointer; display: list-item; }
+.sf-lab .sfl-more p { margin-top: 8px; }
+
+/* Bird observation, the target and its nearest neighbours */
+.sf-lab .sfl-plot, .sf-lab .sfl-terrain { background: #edf6f5; border-radius: 12px; padding: 8px 10px 12px; }
+.sf-lab .sfl-graph { display: block; width: 100%; max-width: 347px; margin: 0 auto; }
+.sf-lab .sfl-legend { display: flex; font-size: 13px; font-weight: 600; gap: 14px; justify-content: center; margin-top: 5px; }
+.sf-lab .sfl-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.sf-lab .sfl-legend span:before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: #183a5a; }
+.sf-lab .sfl-legend span:first-child:before { background: #da8e17; width: 16px; height: 16px; clip-path: polygon(50% 0,63% 33%,100% 38%,72% 60%,80% 100%,50% 78%,20% 100%,28% 60%,0 38%,37% 33%); border-radius: 0; }
+.sf-lab .sfl-legend span:last-child:before { background: #09786f; clip-path: polygon(50% 0,100% 100%,0 100%); border-radius: 0; }
+.sf-lab .sfl-reading { border-bottom: 1px solid var(--sfl-line); padding-bottom: 15px; }
+.sf-lab .sfl-reading p:first-child { display: flex; align-items: center; gap: 16px; font-weight: 700; }
+.sf-lab .sfl-reading strong { color: var(--sfl-sea); font-size: 27px; line-height: 1.5; }
+.sf-lab .sfl-votes { font-size: 14px; margin-top: 3px; color: var(--sfl-muted); }
+.sf-lab .sfl-control-title { font-size: 15px; font-weight: 700; margin: 16px 0 8px; }
+.sf-lab .sfl-samples { display: grid; gap: 7px; }
+.sf-lab .sfl-samples button { width: 100%; padding: 10px 14px; min-height: 49px; font-size: 15px; text-align: left; justify-content: space-between; }
+.sf-lab .sfl-samples button span { font-size: 14px; font-weight: 500; margin-left: auto; margin-right: 6px; }
+.sf-lab .sfl-samples button[aria-pressed=true] { background: var(--sfl-pale); color: var(--sfl-sea); border-color: #3f9088; }
+.sf-lab .sfl-explain { font-size: 14px; margin-top: 14px; min-height: 3.4em; color: var(--sfl-muted); }
+
+/* Paddy map and command editor */
+.sf-lab .sfl-map { display: block; width: 100%; max-width: 376px; margin: auto; }
+.sf-lab .sfl-robot { transition: transform .32s ease-in-out; }
+.sf-lab .sfl-status { font-size: 14px; font-weight: 700; text-align: center; min-height: 3.4em; display: grid; align-items: center; padding: 0 6px; }
+.sf-lab .sfl-row { display: flex; gap: 8px; align-items: center; }
+.sf-lab .sfl-text { padding: 0 4px; background: transparent; border: 0; color: var(--sfl-sea); font-size: 14px; gap: 4px; }
+.sf-lab .sfl-text .sfl-icon { width: 16px; height: 16px; }
+.sf-lab .sfl-count { margin-right: auto; font-family: "Space Grotesk", Arial, sans-serif; color: var(--sfl-muted); font-size: 14px; }
+.sf-lab .sfl-sequence { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 4px; }
+.sf-lab .sfl-sequence > * {
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  padding: 0;
+  height: clamp(41px, 5.4vw, 52px);
+  min-height: 0;
+  background: #f1f5f5;
+  border: 1px dashed #b7ccce;
+}
+.sf-lab .sfl-sequence button { background: var(--sfl-ink); border: 1px solid var(--sfl-ink); color: white; opacity: 1; }
+.sf-lab .sfl-sequence button.sfl-error { background: #a93232; border-color: #a93232; }
+.sf-lab .sfl-sequence button.sfl-current { background: #f5b654; border-color: #dd9220; color: var(--sfl-ink); }
+.sf-lab .sfl-sequence button.sfl-done { background: var(--sfl-sea); border-color: var(--sfl-sea); }
+.sf-lab .sfl-arrows { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 20px 0 12px; }
+.sf-lab .sfl-arrows button { min-height: 56px; padding: 0; gap: 6px; color: var(--sfl-sea); }
+.sf-lab .sfl-arrows .sfl-icon { width: 22px; height: 22px; }
+.sf-lab .sfl-run, .sf-lab .sfl-next-map { width: 100%; }
+.sf-lab .sfl-next-map { margin-top: 10px; }
+
+/* Local letter builder and printable text */
+.sf-lab .sfl-letter-layout { align-items: start; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); }
+.sf-lab .sfl-form { display: grid; gap: 12px; }
+.sf-lab .sfl-form label { display: grid; gap: 4px; font-size: 14px; font-weight: 700; min-width: 0; }
+.sf-lab .sfl-form :is(select, textarea) { width: 100%; min-width: 0; min-height: 44px; border: 1px solid #b8ced1; border-radius: 7px; background: white; font-size: 16px; font-weight: 500; padding: 9px 10px; }
+.sf-lab .sfl-form textarea { resize: vertical; line-height: 1.55; }
+.sf-lab .sfl-form small, .sf-lab .sfl-result { font-size: 13px; line-height: 1.55; color: var(--sfl-muted); }
+.sf-lab .sfl-postcard {
+  position: relative;
+  min-height: 300px;
+  padding: 30px 26px 26px;
+  border-radius: 5px;
+  background: #fcf6e7;
+  border: 1px solid #e7dec8;
+  box-shadow: 0 5px 0 -2px #f1ebda;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  user-select: text;
+}
+.sf-lab .sfl-stamp { position: absolute; top: 13px; right: 12px; width: min(31%, 110px); }
+.sf-lab .sfl-postcard h3 { font-size: 20px; font-weight: 700; margin: 3px 0 31px; line-height: 1.5; }
+.sf-lab .sfl-message { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.68; font-weight: 600; }
+.sf-lab .sfl-actions { display: flex; gap: 10px; margin: 18px 0 8px; }
+.sf-lab .sfl-actions .sfl-solid { flex: 1; }
+.sf-lab .sfl-copy { flex: .75; }
+.sf-lab .sfl-result { text-align: center; }
+
+@media (hover: hover) {
+  .sf-lab button:enabled:hover { background: var(--sfl-pale); color: var(--sfl-sea); border-color: var(--sfl-sea); }
+  .sf-lab .sfl-solid:enabled:hover { background: var(--sfl-sea); color: white; }
+  .sf-lab .sfl-sequence button:enabled:hover { background: #a93232; border-color: #a93232; color: white; }
+}
+@media (max-width: 740px) {
+  dialog.sf-lab {
+    --sfl-pad: clamp(14px, 4.8vw, 26px);
+    width: min(490px, calc(100vw - 16px));
+    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 16px);
+    border-radius: 14px;
+  }
+  .sf-lab .sfl-page { padding-block: 0 18px; }
+  .sf-lab .sfl-heading { min-height: 54px; gap: 9px; font-size: 12px; }
+  .sf-lab .sfl-number { font-size: 11px; padding-right: 9px; }
+  .sf-lab .sfl-close { width: 40px; min-height: 40px; }
+  .sf-lab #sfl-title { font-size: clamp(19px, 5.6vw, 26px); margin: 12px 0 5px; }
+  .sf-lab #sfl-lead { font-size: 14px; }
+  .sf-lab .sfl-split { grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
+  .sf-lab .sfl-plot, .sf-lab .sfl-terrain { padding: 3px 6px 7px; }
+  .sf-lab .sfl-graph { max-width: min(290px, 32vh); min-width: 222px; }
+  .sf-lab .sfl-legend { font-size: 12px; }
+  .sf-lab .sfl-reading { padding-bottom: 9px; }
+  .sf-lab .sfl-reading strong { font-size: 22px; }
+  .sf-lab .sfl-votes, .sf-lab .sfl-explain { font-size: 13px; margin-top: 2px; }
+  .sf-lab .sfl-explain { margin-top: 8px; }
+  .sf-lab .sfl-control-title { margin: 8px 0 6px; font-size: 14px; }
+  .sf-lab .sfl-samples { gap: 5px; }
+  .sf-lab .sfl-samples button { min-height: 44px; padding: 7px 10px; font-size: 14px; }
+  .sf-lab .sfl-samples button span { font-size: 13px; }
+  .sf-lab .sfl-more, .sf-lab .sfl-note { margin-top: 12px; padding-top: 11px; font-size: 13px; }
+  .sf-lab .sfl-map { max-width: min(340px, 39vh); min-width: 220px; }
+  .sf-lab .sfl-status { font-size: 13px; min-height: 2em; }
+  .sf-lab .sfl-sequence { margin-top: 0; gap: 5px; }
+  .sf-lab .sfl-sequence > * { height: 42px; }
+  .sf-lab .sfl-arrows { margin: 12px 0 10px; gap: 6px; }
+  .sf-lab .sfl-arrows button { min-height: 48px; gap: 3px; }
+  .sf-lab .sfl-solid { min-height: 48px; }
+  .sf-lab .sfl-form { gap: 9px; }
+  .sf-lab .sfl-postcard { padding: 20px 16px; min-height: auto; font-size: 15px; }
+  .sf-lab .sfl-postcard h3 { font-size: 18px; margin-bottom: 32px; }
+  .sf-lab .sfl-actions button { font-size: 14px; padding-inline: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sf-lab[open], .sf-lab * { animation: none; transition: none !important; }
+}

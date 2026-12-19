@@ -1,0 +1,21 @@
+.future-invite{display:block;position:relative;isolation:isolate;overflow:hidden;border-radius:10px;background:#073774;color:white;margin-top:clamp(32px,4vw,68px)}
+.future-invite .future-land,.future-invite::after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:50% 64%;z-index:-3}
+.future-invite::after{content:"";background:linear-gradient(90deg,rgba(0,27,74,.82),rgba(0,32,74,.5) 38%,transparent 78%);z-index:-2}
+.future-invite .future-ryu{position:absolute;top:8%;right:-2%;width:43%;z-index:-1;height:auto;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.future-copy{display:grid;gap:8px;padding:clamp(26px,4vw,54px) 5%;color:white;line-height:1.65;font-weight:700}
+.future-copy small{letter-spacing:.1em;font-size:clamp(.77rem,1.2vw,1rem)}
+.future-copy strong{font-weight:800;letter-spacing:.015em;font-size:clamp(1.45rem,2.95vw,2.55rem);line-height:1.45;word-break:keep-all}
+.future-copy>span{font-size:clamp(.85rem,1.25vw,1rem);margin-top:4px;color:#fff}
+.future-invite:hover .future-copy>span{text-decoration:underline;text-underline-offset:.3em}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.future-invite:hover .future-ryu{transform:translate(-5%,4%) scale(1.05)}}
+@media(max-width:820px){
+  .future-copy strong{max-width:7.5em}
+  .future-invite .future-ryu{top:14%;width:58%;right:-10%}
+}
+@media(max-width:500px){
+  .future-copy{padding:24px 6%}
+  .future-invite .future-ryu{top:17%;width:60%;right:-17%}
+  .future-invite::after{background:linear-gradient(90deg,rgba(0,27,74,.86),rgba(0,32,74,.54) 46%,transparent 95%)}
+}
+@media(max-width:355px){.future-invite .future-ryu{top:20%;right:-23%}.future-copy strong{font-size:1.3rem}}
+
