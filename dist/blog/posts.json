@@ -1,5 +1,16 @@
 [
   {
+    "slug": "mirachalle-humanoid",
+    "title": "みらチャレに、ヒューマノイドロボットが登場",
+    "date": "2026-12-19",
+    "category": "イベント",
+    "excerpt": "ShimaneAIの展示ブースに、ヒューマノイドロボットを連れてきました。青く光る顔と、龍のパネルが目印です。会場にいらっしゃる皆さん、ぜひ会いに来てください。",
+    "image": "/assets/blog/mirachalle-humanoid.jpg",
+    "imageWidth": 1152,
+    "imageHeight": 1536,
+    "imageAlt": "みらチャレの展示ブースで、ShimaneAIの龍のパネルの隣に座るヒューマノイドロボット"
+  },
+  {
     "slug": "prevent-ai-hallucinations",
     "title": "AIに「わからない」と言わせる一言──もっともらしい誤りを防ぐ3つの工夫と中小企業の確認ルール",
     "date": "2026-12-18",

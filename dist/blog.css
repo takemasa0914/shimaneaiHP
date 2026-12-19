@@ -62,3 +62,30 @@
   .step-index a { grid-template-columns: 1.8em 1fr; }
   .step-index small { grid-column: 2; }
 }
+
+/* みらチャレの会場写真は、ロボットの顔と龍のパネルをサムネイルに収める。 */
+.blog-card-thumb img[src="/assets/blog/mirachalle-humanoid.jpg"],
+.booth-notice img { object-position: center 59%; }
+.booth-notice { display: flex; align-items: center; gap: clamp(12px, 2vw, 28px); padding-block: 15px; border-bottom: 1px solid var(--v-rule); color: var(--ink); }
+.booth-notice img { width: 96px; height: 64px; object-fit: cover; border-radius: 4px; }
+.booth-notice .ink-label { font-size: .75rem; }
+.booth-notice strong { display: block; margin-top: 3px; font-size: clamp(.96rem, 1.5vw, 1.2rem); line-height: 1.5; text-wrap: balance; }
+.booth-notice > span:last-child { margin-left: auto; font-size: 1.4rem; }
+.booth-notice:hover strong { text-decoration: underline; text-underline-offset: .22em; }
+.booth-story { max-width: 1080px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 26px clamp(28px, 6vw, 84px); align-content: center; padding-block: clamp(26px, 4vw, 60px); border-bottom: 1px solid var(--v-rule); }
+.booth-story header { align-self: end; }
+.booth-story h1 { font: 600 clamp(1.8rem, 3vw, 2.65rem)/1.4 var(--v-serif); letter-spacing: -.05em; margin: 14px 0 20px; color: var(--ink); word-break: keep-all; }
+.booth-story figure { grid-area: 1 / 2 / 3 / 3; align-self: center; width: 100%; margin: 0 auto; }
+.booth-story .article-section { padding-bottom: 0; }
+@media (max-width: 800px) {
+  .booth-story { grid-template-columns: 1fr; max-width: 560px; }
+  .booth-story figure { grid-area: auto; }
+  .booth-story h1 { font-size: clamp(1.9rem, 7.8vw, 2.55rem); }
+}
+@media (max-width: 600px) {
+  .booth-notice { padding-block: 12px; }
+  .booth-notice img { width: 70px; height: 70px; object-position: 18% 64%; }
+  .booth-notice .ink-label { font-size: .68rem; gap: 6px; }
+  .booth-notice .ink-label::before { width: 15px; }
+  .booth-notice strong { word-break: keep-all; font-size: .91rem; }
+}
