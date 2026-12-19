@@ -18,12 +18,14 @@ for (const p of posts) {
     if (p[key] === undefined || p[key] === "") errors.push(p.slug + ": " + key + " が未設定です");
   }
   if (typeof p.imageAlt !== "string") errors.push(p.slug + ": imageAlt は文字列で指定してください（装飾画像は空文字）");
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug)) { errors.push("不正なslug: " + p.slug); continue; }
   if (slugs.has(p.slug)) errors.push("slug が重複しています: " + p.slug);
   slugs.add(p.slug);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date)) errors.push(p.slug + ": date は YYYY-MM-DD で指定してください");
   if (!existsSync(join(root, "blog", p.slug + ".html"))) errors.push("記事ページがありません: dist/blog/" + p.slug + ".html");
   if (!existsSync(join(root, p.image))) errors.push("画像がありません: dist" + p.image);
 }
+if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 posts.sort((a, b) => b.date.localeCompare(a.date));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -58,6 +60,56 @@ function update(file, list) {
 }
 update("index.html", posts.slice(0, HOME_LIMIT));
 update("blog.html", posts);
+
+// 記事を複製しても古い正規URLや紹介画像を残さない。
+const origin = "https://shimaneai.com";
+const pages = ["/", "/services", "/projects", "/members", "/blog", "/future"];
+function sync(file, content) {
+  const path = join(root, file);
+  if (existsSync(path) && readFileSync(path, "utf8") === content) return;
+  if (check) errors.push(file + ": node scripts/build-blog.mjs で更新してください");
+  else { writeFileSync(path, content); console.log("updated " + file); }
+}
+
+for (const p of posts) {
+  const file = "blog/" + p.slug + ".html";
+  const url = origin + "/blog/" + p.slug;
+  const html = readFileSync(join(root, file), "utf8");
+  const section = /  <!-- blog:meta:start -->[\s\S]*?  <!-- blog:meta:end -->/;
+  if (!section.test(html)) { errors.push(file + ": 記事のメタ情報の目印がありません"); continue; }
+  const article = {
+    "@context": "https://schema.org", "@type": "BlogPosting",
+    mainEntityOfPage: url, headline: p.title, description: p.excerpt,
+    image: origin + p.image, datePublished: p.date, inLanguage: "ja",
+    publisher: { "@type": "Organization", "@id": origin + "/#organization", name: "ShimaneAI", url: origin + "/" }
+  };
+  const meta = {
+    "og:type": "article", "og:locale": "ja_JP", "og:url": url,
+    "og:title": p.title + "｜ShimaneAI", "og:description": p.excerpt,
+    "og:image": origin + p.image, "og:image:width": p.imageWidth,
+    "og:image:height": p.imageHeight, "og:image:alt": p.imageAlt || p.title,
+    "article:published_time": p.date
+  };
+  const block = [
+    "  <!-- blog:meta:start -->",
+    '  <link rel="canonical" href="' + esc(url) + '">',
+    ...Object.entries(meta).map(([key, val]) => '  <meta property="' + key + '" content="' + esc(val) + '">'),
+    '  <meta name="twitter:card" content="summary_large_image">',
+    '  <script type="application/ld+json">',
+    JSON.stringify(article, null, 2).replace(/</g, "\\u003c"),
+    "  </script>",
+    "  <!-- blog:meta:end -->"
+  ].join("\n");
+  sync(file, html.replace(section, () => block));
+  pages.push("/blog/" + p.slug);
+}
+
+if (!errors.length) sync("sitemap.xml", [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...pages.map(path => "  <url><loc>" + esc(origin + path) + "</loc></url>"),
+  "</urlset>", ""
+].join("\n"));
 
 if (errors.length) { console.error(errors.map(e => "ERROR: " + e).join("\n")); process.exit(1); }
 console.log("blog OK: " + posts.length + " post(s)" + (check ? " (check)" : ""));

@@ -55,7 +55,13 @@ HiroshimAIの実績はShimaneAI自身の実績と区別し、公式サイトの�
 1. 既存の記事（例：`dist/blog/ai-adoption-shimane.html`）を複製して `dist/blog/<slug>.html` を作り、本文を書き換えます。
 2. 記事の画像を `dist/assets/blog/` に置きます。
 3. `dist/blog/posts.json` に記事を1件追加します（`slug`・`title`・`date`（YYYY-MM-DD）・`category`・`excerpt`・`image`・`imageWidth`・`imageHeight`・`imageAlt`）。
-4. `node scripts/build-blog.mjs` を実行すると、トップのブログ欄（新しい順に最大3件）と `/blog`（全件）の記事カードが更新されます。
-5. `node scripts/build-blog.mjs --check` で、記事ページ・画像の有無とカードの更新漏れを確認できます。
+4. `node scripts/build-blog.mjs` を実行すると、トップのブログ欄（新しい順に最大3件）と `/blog`（全件）の記事カード、記事の正規URL・共有用メタ情報・構造化データ、`dist/sitemap.xml` が更新されます。
+5. `node scripts/build-blog.mjs --check` で、記事ページ・画像の有無とカード・メタ情報・サイトマップの更新漏れを確認できます。
 
 記事には、実在しない事例や裏付けのない数値・成果を載せないでください。説明用の例は「説明用の架空例」と明記します。
+
+## 検索への掲載
+
+- 公開URLは https://shimaneai.com/ に統一します。記事を複製する際は `blog:meta:start` と `blog:meta:end` を残し、title と description も本文に合わせます。
+- 固定ページを追加したら、正規URLと `scripts/build-blog.mjs` の pages にも追加します。
+- トップの google-site-verification は Search Console の確認用です。ページ改修時にも残してください。
