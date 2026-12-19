@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>アクセス解析について｜ShimaneAI</title>
+  <link rel="icon" href="/assets/shimaneai-icon.png" type="image/png">
+  <link rel="canonical" href="https://shimaneai.com/privacy">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f6fafb;color:#153955;font:16px/1.95 "Yu Gothic Medium","Hiragino Kaku Gothic ProN",sans-serif}
+    main{max-width:48rem;margin:auto;padding:clamp(1.5rem,5vw,4rem) 6% 4rem}img{display:block;width:156px;height:auto;margin-bottom:3rem}
+    h1,h2{line-height:1.45;color:#072342;text-wrap:balance}h1{font-size:clamp(1.65rem,4vw,2.45rem)}h2{font-size:1.25rem;margin:2.3rem 0 .5rem}
+    p{margin:.5rem 0 1.1rem}a{color:#056460;text-underline-offset:.24em}a:focus-visible,button:focus-visible{outline:3px solid #bd6418;outline-offset:5px}
+    section{padding:1.5rem 0;border-block:1px solid #bbd4da;margin:2rem 0}section h2{margin:0}
+    button{font:inherit;padding:.55rem 1.25rem;color:#fff;border:0;border-radius:.45rem;background:#075d60;cursor:pointer}button:hover{background:#073d46}
+    small{display:block;margin-top:1rem}nav{display:flex;flex-wrap:wrap;gap:1rem 2rem}
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/"><img src="/assets/shimaneai-logo.png" width="763" height="209" alt="ShimaneAI ホームへ"></a>
+    <h1>アクセス解析について</h1>
+    <p>ShimaneAIでは、どこからサイトに訪れ、どのページを読んでいただいたかを知り、記事やご相談の案内を改善するため、Google のアクセス解析サービス「Google アナリティクス 4」を使っています。</p>
+    <h2>計測する情報</h2>
+    <p>閲覧したページ、参照元、キャンペーンの識別情報、端末やブラウザの種類、おおよその地域、スクロールやご相談ボタンの利用状況などが Google に送信されます。訪問を区別するために、Cookie（クッキー）を使うことがあります。</p>
+    <p>メールや公式LINEを開く操作と、公式LINEのQRコードを表示する操作を集計します。メールの本文や「未来の旅」で書いた手紙の内容は、アクセス解析に送りません。広告のパーソナライズも無効にしています。</p>
+    <section>
+      <h2>このブラウザでの計測設定</h2>
+      <p id="status" role="status">この設定ページではアクセス解析を行いません。</p>
+      <button id="toggle" type="button" hidden>計測を停止する</button>
+      <noscript>JavaScriptが無効なため、アクセス解析は動作しません。</noscript>
+      <small>設定はこの端末のブラウザに保存します。変更は次に開くページから反映されます。すでに開いているページは再読み込みしてください。ブラウザのサイトデータを消去すると設定もリセットされます。</small>
+    </section>
+    <p><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google によるデータの利用</a>と<a href="https://policies.google.com/privacy?hl=ja">プライバシーポリシー</a>をご覧ください。<a href="https://tools.google.com/dlpage/gaoptout?hl=ja">Google のオプトアウト用アドオン</a>もご利用いただけます。</p>
+    <nav aria-label="関連リンク"><a href="/">ホームへ戻る</a><a href="mailto:takemasa@shimaneai.com">ShimaneAIに問い合わせる</a></nav>
+  </main>
+  <script>
+    const key = 'shimaneai.analytics.off';
+    const toggle = document.getElementById('toggle');
+    const notice = document.getElementById('status');
+    function refresh(change) {
+      try {
+        if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') {
+          notice.textContent = 'ブラウザのプライバシー設定により、計測を停止しています。';
+          return;
+        }
+        if (change) {
+          if (localStorage.getItem(key) === '1') localStorage.removeItem(key);
+          else localStorage.setItem(key, '1');
+        }
+        const off = localStorage.getItem(key) === '1';
+        notice.textContent = off ? 'このブラウザでの計測を停止しています。' : 'このブラウザでの計測を許可しています。';
+        toggle.hidden = false;
+        toggle.textContent = off ? '計測を再開する' : '計測を停止する';
+      } catch {
+        toggle.hidden = true;
+        notice.textContent = 'ブラウザの設定により、計測設定を保存できません。';
+      }
+    }
+    refresh(false);
+    toggle.addEventListener('click', () => refresh(true));
+  </script>
+</body>
+</html>

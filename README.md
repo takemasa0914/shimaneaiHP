@@ -65,3 +65,11 @@ HiroshimAIの実績はShimaneAI自身の実績と区別し、公式サイトの�
 - 公開URLは https://shimaneai.com/ に統一します。記事を複製する際は `blog:meta:start` と `blog:meta:end` を残し、title と description も本文に合わせます。
 - 固定ページを追加したら、正規URLと `scripts/build-blog.mjs` の pages にも追加します。
 - トップの google-site-verification は Search Console の確認用です。ページ改修時にも残してください。
+
+## GA4 と集客指標
+
+- 公開ページでは <head> に `<script src="/site-metrics.js" defer></script>` を一度だけ配置します。shimaneai.com と www.shimaneai.com が計測対象です。GTM や別のタグを重複して置かないでください。/privacy は設定専用で計測しません。
+- GA4のウェブストリームでは履歴イベントによるページビュー、離脱クリック、サイト内検索、フォーム操作の自動計測をオフにします。トップと /future の場面変更はページビューに含めません。
+- `consultation_click` は無料相談欄への移動、`contact_email_click` は相談用のメールリンク、`line_click` は公式LINEへのリンク、`line_qr_view` は公式LINEのQR表示です。送信・友だち追加の完了は集計できません。外部イベントの主催者LINEは除外します。
+- 配布先ごとの例は `https://shimaneai.com/?utm_source=line&utm_medium=social&utm_campaign=official_menu`、`https://shimaneai.com/?utm_source=instagram&utm_medium=social&utm_campaign=profile` です。既存ページ間のリンクにはUTMを付けません。識別子には氏名、メール、会員番号、自由記述を含めないでください。
+- 検索は Search Console のクエリ × ページで確認し、流入後は GA4 のセッションの参照元 / メディア × ランディングページ × キーイベントで比較します。クエリと個別の申し込みを紐づけるものではありません。
