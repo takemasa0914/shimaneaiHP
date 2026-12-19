@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#063987">
   <title>龍と飛ぼう、未来の島根へ。｜ShimaneAI 未来の旅</title>
-  <meta name="description" content="宍道湖、邑南町の棚田、隠岐の海。ShimaneAIの龍と一緒に、5年後、10年後、20年後の島根へ。AIの学習とロボットのプログラミングを体験し、未来の自分に手紙を書こう。">
+  <meta name="description" content="宍道湖、邑南町の棚田、隠岐の海。ShimaneAIの龍と一緒に、5年後、10年後、20年後の島根へ。AIとロボットを体験しよう。島根の課題に仲間と挑むAIハッカソンも計画中。">
   <link rel="canonical" href="https://shimaneai.com/future">
   <meta property="og:url" content="https://shimaneai.com/future">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="龍と飛ぼう、未来の島根へ。｜ShimaneAI">
-  <meta property="og:description" content="5年後、10年後、20年後。AIやロボットと、きみは何をつくる？">
+  <meta property="og:description" content="5年後、10年後、20年後。AIとロボットで、島根の何を変えよう？">
   <meta property="og:image" content="https://shimaneai.com/assets/future/poster.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/shimaneai-icon.png" type="image/png">
@@ -19,7 +19,7 @@
   <link rel="preload" as="image" href="/assets/future/ryu.webp">
   <link rel="stylesheet" href="/assets/future/flight.css">
   <link rel="stylesheet" href="/assets/future/labs.css">
-  <noscript><style>.tools,.trip-nav,.actions{display:none}.story[hidden]{display:block!important}.stories{display:block;background:#09234bd9}.story{margin:2.5rem 0}.story h1,.story h2{font-size:clamp(22px,5vw,51px)}.story .lead{max-width:100%!important}.flight{display:none}body>noscript{position:static;display:block}</style></noscript>
+  <noscript><style>.tools,.trip-nav,.actions,.qr-open,.ideas{display:none}.join .actions{display:flex}.story[hidden]{display:block!important}.stories{display:block;background:#09234bd9}.story{margin:2.5rem 0}.story h1,.story h2{font-size:clamp(22px,5vw,51px)}.story .lead{max-width:100%!important}.flight{display:none}body>noscript{position:static;display:block}</style></noscript>
   <script src="/assets/future/labs.js" defer></script>
   <script src="/assets/future/flight.js" defer></script>
 </head>
@@ -39,7 +39,8 @@
       <div class="tools">
         <button type="button" id="sound" aria-label="音をオンにする" aria-pressed="false"><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-label">SOUND <b>OFF</b></span></button>
         <button type="button" id="motion" aria-label="動きを止める" title="動きを止める"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-icon" d="M8 5v14M16 5v14" stroke-width="3"/><path class="play-icon" d="M7 4v16l13-8Z" fill="currentColor"/></svg></button>
-        <button type="button" class="guide-button" aria-haspopup="dialog" aria-controls="guide"><svg aria-hidden="true"><use href="#book"/></svg><span>旅のしおり</span></button>
+        <button type="button" class="guide-button" aria-label="旅のしおり" aria-haspopup="dialog" aria-controls="guide"><svg aria-hidden="true"><use href="#book"/></svg><span>旅のしおり</span></button>
+        <a class="join-shortcut" href="#join" aria-label="ShimaneAIに相談する・ハッカソンの公式LINE案内へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.7 16.9A8 8 0 0 1 2 11c0-5 4.8-8.5 10-8.5S22 6 22 11c0 4.9-4.4 8.4-10 8.4a12 12 0 0 1-2.9-.3L4 22z"/><path d="M8 11h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.6"/></svg>LINE・相談</a>
       </div>
     </header>
 
@@ -48,6 +49,7 @@
       <div class="view"><img src="/assets/future/birds.webp" alt="" fetchpriority="low"></div>
       <div class="view"><img src="/assets/future/field.webp" alt="" fetchpriority="low"></div>
       <div class="view"><img src="/assets/future/islands.webp" alt="" fetchpriority="low"></div>
+      <div class="view"><img src="/assets/future/team.png" alt="" fetchpriority="low"></div>
     </div>
     <div class="veil" aria-hidden="true"></div>
     <div class="skyway" aria-hidden="true">
@@ -79,20 +81,51 @@
       <section class="story" id="five" aria-labelledby="five-title" hidden>
         <p class="place"><strong>5年後</strong><svg aria-hidden="true"><use href="#pin"/></svg>松江・宍道湖</p>
         <h2 id="five-title" tabindex="-1"><span>あの鳥の名前、</span><span>AIに教えよう。</span></h2>
-        <p class="lead">宍道湖の観察会で、AIがハクチョウをカモと間違えた。<br class="wide">どんなお手本を足したら、見分けられるかな？</p>
+        <p class="lead">ポケットの中のAI先生が、ハクチョウをカモと間違えた。<br class="wide">渡り鳥を見守るために、今度はきみが先生だ。</p>
+        <button type="button" class="insight" aria-haspopup="dialog" aria-controls="insight-1">
+          <span class="hint-quote">一人ひとりの生徒に、この技術を使った家庭教師がいるところを想像してみてください。</span>
+          <span class="hint-author">ビル・ゲイツ<span>未来の話を読む <svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
+        </button>
         <div class="actions"><button class="cta" data-lab="1" aria-haspopup="dialog">AIに水鳥を教える<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><a href="#ten" class="next">10年後へ <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
       </section>
       <section class="story" id="ten" aria-labelledby="ten-title" hidden>
         <p class="place"><strong>10年後</strong><svg aria-hidden="true"><use href="#pin"/></svg>邑南町・棚田</p>
         <h2 id="ten-title" tabindex="-1"><span>棚田を走る、</span><span>ぼくらのロボ。</span></h2>
-        <p class="lead">朝の見回りは、小さなロボットと一緒に。<br class="wide">稲を踏まずに進めるように、道順をプログラムしよう。</p>
+        <p class="lead">広い棚田を毎朝ひとりで回るのは大変だ。<br class="wide">水不足を知らせるロボに、田んぼの道を教えよう。</p>
+        <button type="button" class="insight" aria-haspopup="dialog" aria-controls="insight-2">
+          <span class="hint-quote">AIの次の波は、フィジカルAIです。</span>
+          <span class="hint-author">ジェンスン・フアン<span>未来の話を読む <svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
+        </button>
         <div class="actions"><button class="cta" data-lab="2" aria-haspopup="dialog">ロボットを動かす<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><a href="#twenty" class="next">20年後へ <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
       </section>
       <section class="story" id="twenty" aria-labelledby="twenty-title" hidden>
         <p class="place"><strong>20年後</strong><svg aria-hidden="true"><use href="#pin"/></svg>隠岐・日本海</p>
         <h2 id="twenty-title" tabindex="-1"><span>未来のきみに、</span><span>何を伝える？</span></h2>
-        <p class="lead">もし、AIが島と島を結ぶ船のかじを取るようになったら。<br class="wide">きみが変えたいこと、ずっと残したいものは何だろう？</p>
-        <div class="actions"><button class="cta" data-lab="3" aria-haspopup="dialog">未来に手紙を書く<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><button class="next guide-button" aria-haspopup="dialog" aria-controls="guide">次の一歩 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+        <p class="lead">部活のあとも、船で島の家に帰れたら。<br class="wide">AIと時刻表をつくるなら、誰の願いを乗せたい？</p>
+        <button type="button" class="insight" aria-haspopup="dialog" aria-controls="insight-3">
+          <span class="hint-quote">この技術をどうつくり、どう使うか。私たち自身が選ばなければなりません。</span>
+          <span class="hint-author">フェイフェイ・リー<span>未来の話を読む <svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
+        </button>
+        <div class="actions"><button class="cta" data-lab="3" aria-haspopup="dialog">未来に手紙を書く<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><a class="next" href="#join">仲間になる<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      </section>
+      <section class="story join" id="join" aria-labelledby="join-title" hidden>
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#star"/></svg> JOIN SHIMANEAI</p>
+        <h2 id="join-title" tabindex="-1"><span>島根の課題を、</span><span>一緒に解こう。</span></h2>
+        <p class="lead">きみなら、どんなことに挑戦してみたい？</p>
+        <div class="ideas" role="group" aria-label="取り組みたいテーマ">
+          <button type="button" aria-pressed="true">水鳥を守る</button>
+          <button type="button" aria-pressed="false">農家を助ける</button>
+          <button type="button" aria-pressed="false">島をつなぐ</button>
+        </div>
+        <p id="idea" aria-live="polite">鳴き声を集めて、渡り鳥が戻ってくる時期を予想しよう。</p>
+        <div class="invitation">
+          <p>ShimaneAIでは、仲間とAIを使って試作品をつくる<br class="wide"><strong>AIハッカソン</strong>を計画中。興味のある人は公式LINEに登録してね。</p>
+          <div class="actions">
+            <a class="cta line-link" href="https://line.me/R/ti/p/%40656bicxu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.7 16.9A8 8 0 0 1 2 11c0-5 4.8-8.5 10-8.5S22 6 22 11c0 4.9-4.4 8.4-10 8.4a12 12 0 0 1-2.9-.3L4 22z"/><path d="M8 11h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.6"/></svg>公式LINEに登録<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button class="qr-open" aria-haspopup="dialog" aria-controls="line-qr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4h-4m-3-2v2m7-8v1M6 6h1v1H6zM17 6h1v1h-1zM6 17h1v1H6z"/></svg>QRコード</button>
+          </div>
+        </div>
+        <a id="mail" href="mailto:takemasa@shimaneai.com">ShimaneAIにメールで相談する <span aria-hidden="true">↗</span></a>
       </section>
     </main>
 
@@ -103,6 +136,7 @@
         <a href="#five"><i><svg aria-hidden="true"><use href="#star"/></svg></i>5年後</a>
         <a href="#ten"><i><svg aria-hidden="true"><use href="#star"/></svg></i>10年後</a>
         <a href="#twenty"><i><svg aria-hidden="true"><use href="#star"/></svg></i>20年後</a>
+        <a href="#join"><i><svg aria-hidden="true"><use href="#star"/></svg></i>挑戦</a>
       </nav>
       <div class="paging">
         <button class="scroll" type="button" aria-label="次の時代へ進む">SCROLL <svg viewBox="0 0 18 28" aria-hidden="true"><rect x="1" y="1" width="16" height="26" rx="8"/><path d="M9 7v5"/></svg></button>
@@ -117,11 +151,12 @@
       <form method="dialog"><button aria-label="しおりを閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
       <p class="eyebrow"><svg aria-hidden="true"><use href="#star"/></svg> SHIMANE FUTURE TRIP</p>
       <h2 id="guide-title">旅のしおり</h2>
-      <p>龍が案内するのは、島根に暮らすきみたちがつくる未来の一例。行きたい時代を選んで、友だちと違う答えも探してみよう。</p>
+      <p>研究者や経営者の言葉から、ShimaneAIが想像した島根の未来。言葉をタップして物語を読んだら、きみの町で試したいことを考えよう。</p>
       <nav aria-label="体験を選ぶ">
         <a href="#five"><img src="/assets/future/birds.webp" alt=""><span><small>5年後　松江・宍道湖</small>AIに水鳥を教える</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
         <a href="#ten"><img src="/assets/future/field.webp" alt=""><span><small>10年後　邑南町・棚田</small>ロボットを動かす</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
         <a href="#twenty"><img src="/assets/future/islands.webp" alt=""><span><small>20年後　隠岐・日本海</small>未来に手紙を書く</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="#join"><img src="/assets/future/team.png" alt=""><span><small>ShimaneAIと一緒に</small>AIハッカソン・相談</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
       <details id="research">
         <summary>探究やゼミで、もう一歩先へ</summary>
@@ -134,11 +169,70 @@
         <a href="/projects#ohnan-craft">島根でのプログラミング教室 ↗</a>
         <a href="/blog/mirachalle-humanoid">ヒューマノイドロボットの展示を見る ↗</a>
       </details>
-      <p class="help">スクロール、スワイプ、矢印キーでも移動できます。龍をタップすると、すぐそばを飛び抜けます。音や動きは画面上のボタンで切り替えられます。体験はすべてこの端末内で完結します。</p>
+      <p class="invite-note">ShimaneAIに興味がある人は、<a href="#join">LINEやメールで気軽に連絡してね。</a>学校の探究や部活のアイデアも、一緒に考えよう。</p>
+      <p class="help">スクロール、スワイプ、矢印キーでも移動できます。龍をタップするたび、飛び方が変わります。音や動きは画面上のボタンで切り替えられます。実験と手紙づくりは端末内で完結します。</p>
       <div class="guide-foot"><a href="#now">旅のはじめに戻る</a><a href="/">ShimaneAI ホームへ ↗</a></div>
+    </div>
+  </dialog>
+  <dialog id="insight-1" class="reader" aria-labelledby="title-1">
+    <div class="page-inner">
+      <form method="dialog"><button aria-label="閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+      <p class="chapter">5年後の宍道湖　／　ShimaneAIの未来予想</p>
+      <h2 id="title-1">宍道湖が、ぼくらの理科室になる。</h2>
+      <p>湖に着くと、イヤホンから「今の鳴き声、昨日と違わない？」。きみのAI先生が、前に一緒に聞いた鳥の声を覚えていた。冬の間、みんなで記録したら、渡り鳥がよく休む場所を見つけられるかもしれない。</p>
+      <p class="think">見つけた場所を、鳥たちが安心して過ごせるようにするには、誰と何を調べよう？</p>
+      <div class="origin">
+        <h3>物語のヒントになった言葉</h3>
+        <p>ゲイツさんは、AIが一人ひとりの学びを支える可能性について、本の感想にこう書きました。</p>
+        <blockquote cite="https://www.gatesnotes.com/books/books-home-topic/reader/brave-new-words">「一人ひとりの生徒に、この技術を使った家庭教師がいるところを想像してみてください。」<small>（日本語訳）</small><span lang="en">Imagine every student having a personal tutor powered by this technology.</span></blockquote>
+        <p class="attribution">ビル・ゲイツ（マイクロソフト共同創業者）</p>
+        <a href="https://www.gatesnotes.com/books/books-home-topic/reader/brave-new-words" target="_blank" rel="noopener noreferrer">Gates Notes　2024年5月21日 ↗</a>
+      </div>
+      <div class="read-actions"><button type="button" class="try" data-try="1">水鳥を見分ける実験へ →</button><a href="#join">ShimaneAIに相談する →</a></div>
+    </div>
+  </dialog>
+  <dialog id="insight-2" class="reader" aria-labelledby="title-2">
+    <div class="page-inner">
+      <form method="dialog"><button aria-label="閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+      <p class="chapter">10年後の邑南町　／　ShimaneAIの未来予想</p>
+      <h2 id="title-2">ロボットが、田んぼの水を見てくれる朝。</h2>
+      <p>「上の田んぼ、水が少ないみたい」。見回りロボから写真が届いた。水路をたどると、落ち葉がぎっしり。何枚もの田んぼを歩いて回るおじいちゃんと、今日はそこだけを見に行けた。</p>
+      <p class="think">ロボットに何を見つけてほしい？　最後に人が確かめたいのは、どんなことだろう？</p>
+      <div class="origin">
+        <h3>物語のヒントになった言葉</h3>
+        <p>フアンさんが講演で語ったのは、周りの様子を捉え、ロボットなどの体を通して現実の世界で動くAIです。</p>
+        <blockquote cite="https://blogs.nvidia.com/blog/computex-2024-jensen-huang/">「AIの次の波は、フィジカルAIです。」<small>（日本語訳）</small><span lang="en">The next wave of AI is physical AI.</span></blockquote>
+        <p class="attribution">ジェンスン・フアン（NVIDIA創業者・CEO）</p>
+        <a href="https://blogs.nvidia.com/blog/computex-2024-jensen-huang/" target="_blank" rel="noopener noreferrer">NVIDIA 公式ブログ　2024年6月2日 ↗</a>
+      </div>
+      <div class="read-actions"><button type="button" class="try" data-try="2">棚田でロボットを動かす →</button><a href="#join">ShimaneAIに相談する →</a></div>
+    </div>
+  </dialog>
+  <dialog id="insight-3" class="reader" aria-labelledby="title-3">
+    <div class="page-inner">
+      <form method="dialog"><button aria-label="閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+      <p class="chapter">20年後の隠岐　／　ShimaneAIの未来予想</p>
+      <h2 id="title-3">島と島をつなぐ船。決めるのは、だれ？</h2>
+      <p>「島の外での部活、最後まで参加できる！」。きみたちが考えた船の時刻表ができた。AIが波の予報や乗りたい人の希望をもとに、いくつもの案を出してくれたんだ。でも、病院に行く人には、朝の便も大切だ。</p>
+      <p class="think">きみが島のみんなと時刻表を決めるなら、最初に誰の話を聞きに行く？</p>
+      <div class="origin">
+        <h3>物語のヒントになった言葉</h3>
+        <p>リーさんは、AIが未来を大きく変えるからこそ、人間が自分で選ぶことに責任を持とうと語っています。</p>
+        <blockquote cite="https://hai.stanford.edu/news/fei-fei-li-candid-look-young-immigrants-rise-ai-trailblazer">「この技術をどうつくり、どう使うか。私たち自身が選ばなければなりません。」<small>（日本語訳）</small><span lang="en">We have to make the choices of how we want to build and use this technology.</span></blockquote>
+        <p class="attribution">フェイフェイ・リー（スタンフォード大学のAI研究者）</p>
+        <a href="https://hai.stanford.edu/news/fei-fei-li-candid-look-young-immigrants-rise-ai-trailblazer" target="_blank" rel="noopener noreferrer">スタンフォード大学 HAI　2023年11月7日 ↗</a>
+      </div>
+      <div class="read-actions"><button type="button" class="try" data-try="3">未来の自分に手紙を書く →</button><a href="#join">ShimaneAIに相談する →</a></div>
+    </div>
+  </dialog>
+  <dialog class="reader" id="line-qr" aria-labelledby="qr-title">
+    <div class="page-inner">
+      <form method="dialog"><button aria-label="閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+      <h2 id="qr-title">ShimaneAI 公式LINE</h2>
+      <a href="https://line.me/R/ti/p/%40656bicxu" target="_blank" rel="noopener noreferrer"><img src="/assets/future/line.svg" width="1184" height="1184" alt="ShimaneAIの友だち追加用QRコード">友だち追加　@656bicxu ↗</a>
+      <p>AIハッカソンに興味のある人は、スマホでこのQRコードを読み取って、公式LINEを友だち追加してね。</p>
     </div>
   </dialog>
   <noscript>旅の体験にはJavaScriptが必要です。<a href="/">ShimaneAI ホームへ</a></noscript>
 </body>
 </html>
-

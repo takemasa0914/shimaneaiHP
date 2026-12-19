@@ -36,9 +36,20 @@
       <h2 id="sfl-title">${title}</h2>
       <p id="sfl-lead">${lead}</p>
       <div class="sfl-body"></div>
+      <div class="after-lab">
+        <p>${['宍道湖に来る鳥の変化を、みんなで記録してみたい？','近くの農家に、見回りで困っていることを聞いてみたい？','手紙に書いた夢を、仲間と一緒に試してみたい？'][number-1]}</p>
+        <a href="#join">AIハッカソンの案内・ShimaneAIへの相談 →</a>
+        ${number===3 ? '<small>手紙を残したいときは、移動する前に保存してね。</small>' : ''}
+      </div>
     </div>`;
     const root = modal.querySelector('.sfl-body');
     [birds, route, letter][number - 1](root, modal);
+    modal.querySelector('.after-lab a').onclick = event => {
+      if(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      modal.close();
+      document.querySelector('.join-shortcut').click();
+    };
     modal.querySelector('.sfl-close').onclick = () => modal.close();
     modal.addEventListener('click', event => {
       if (event.target === modal) modal.close();
