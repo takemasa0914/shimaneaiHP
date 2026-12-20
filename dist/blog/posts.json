@@ -1,5 +1,18 @@
 [
   {
+    "slug": "shimane-dx",
+    "title": "島根の中小企業のDX、何から始める？ 松江の宿と出雲の工場で考える業務効率化",
+    "date": "2026-12-20",
+    "category": "DX実践ガイド",
+    "excerpt": "松江の宿の問い合わせ対応と、出雲の工場の受発注を例に、生成AIを使う仕事と手順を変える仕事を見分けます。月に何時間を減らせるか、確認・修正の時間も含めて試算できます。",
+    "image": "/assets/stories/studio.webp",
+    "imageWidth": 1280,
+    "imageHeight": 853,
+    "imageAlt": "工房で作り手たちが商品の見せ方を話し合うイメージ",
+    "author": "ShimaneAI",
+    "modified": "2026-12-20"
+  },
+  {
     "slug": "mirachalle-humanoid",
     "title": "みらチャレに、ヒューマノイドロボットが登場",
     "date": "2026-12-19",

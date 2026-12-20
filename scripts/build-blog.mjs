@@ -81,6 +81,7 @@ for (const p of posts) {
     "@context": "https://schema.org", "@type": "BlogPosting",
     mainEntityOfPage: url, headline: p.title, description: p.excerpt,
     image: origin + p.image, datePublished: p.date, inLanguage: "ja",
+    ...(p.author === "ShimaneAI" ? { author: { "@type": "Organization", "@id": origin + "/#organization", name: p.author, url: origin + "/" } } : {}),
     publisher: { "@type": "Organization", "@id": origin + "/#organization", name: "ShimaneAI", url: origin + "/" }
   };
   const breadcrumb = {
@@ -118,7 +119,8 @@ for (const p of posts) {
 // Use editorial dates only for substantial changes, never the deployment date.
 const changes = new Map([
   ["/", "2026-12-20"],
-  ["/services", "2026-12-20"]
+  ["/services", "2026-12-20"],
+  ["/blog", "2026-12-20"]
 ]);
 for (const post of posts) {
   if (post.modified && /^\d{4}-\d{2}-\d{2}$/.test(post.modified) && post.modified >= post.date)
