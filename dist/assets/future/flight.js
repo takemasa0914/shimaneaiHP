@@ -135,6 +135,15 @@
     current = to;
     lastChange = initial ? -Infinity : performance.now();
     const story = stories[to], view = landscapes[to];
+    // The last three scenes are full-screen, so native lazy loading alone
+    // would fetch them on arrival. Keep one scene ahead of the reader.
+    for (const scene of [view, landscapes[to + 1], landscapes[to - 1]]) {
+      const image = scene?.querySelector("img[data-landscape]");
+      if (image) {
+        image.src = image.dataset.landscape;
+        image.removeAttribute("data-landscape");
+      }
+    }
     trip.dataset.page = String(to);
     trip.style.setProperty("--track", (100*to/(stories.length-1)) + "%");
     stories.forEach((section, i) => {

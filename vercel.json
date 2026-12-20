@@ -5,6 +5,16 @@
   "installCommand": "",
   "outputDirectory": "dist",
   "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "shimane-ai.vercel.app" }],
+      "destination": "https://shimaneai.com/:path*",
+      "permanent": true
+    },
+    { "source": "/index", "destination": "/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

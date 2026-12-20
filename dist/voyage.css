@@ -248,3 +248,23 @@ body { color:var(--v-ink); background:var(--v-paper); }
 @media(max-width:480px) {
  .report-photos.spi-pair { grid-template-columns:minmax(0,1fr); gap:12px; }
 }
+
+/* A worked example remains readable without opening a story. */
+.v-practice-intro { max-width:46em; margin:18px 0 30px; color:#304d58; line-height:2; }
+.v-practice-intro a,.lesson-guides a { color:#165d59; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.28em; }
+.chapter-head.chapter-service h1 { font-size:clamp(1.7rem,3.6vw,3.25rem); line-height:1.42; }
+.field-lesson { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:32px clamp(28px,6vw,88px); padding-block:clamp(42px,6vw,80px) 0; }
+.lesson-copy h2 { color:var(--v-ink); font:600 clamp(1.5rem,3vw,2.6rem)/1.5 var(--v-serif); letter-spacing:-.04em; margin:0 0 20px; }
+.lesson-copy p:not(.ink-label),.lesson-note dd { color:#304d58; font-size:1rem; line-height:1.95; margin:0 0 1em; }
+.lesson-note { align-self:center; background:#e9efea; padding:clamp(21px,3vw,40px); border-radius:12px; }
+.lesson-note h3 { color:var(--v-ink); font:600 clamp(1.1rem,1.7vw,1.35rem)/1.6 var(--v-serif); margin:0; }
+.lesson-note dl { margin:0; }
+.lesson-note dt { font-weight:700; font-size:.9rem; color:#165d59; margin:18px 0 4px; }
+.lesson-note dd:last-child { margin:0; }
+.lesson-guides { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:8px 30px; padding-block:17px; border-block:1px solid var(--v-rule); }
+.lesson-guides a { padding-block:6px; line-height:1.8; font-size:.95rem; }
+@media(max-width:800px) {
+  .chapter-head.chapter-service h1 { font-size:clamp(1.55rem,8.2vw,2.45rem); }
+  .field-lesson { grid-template-columns:minmax(0,1fr); gap:22px; }
+  .lesson-guides { flex-direction:column; align-items:flex-start; }
+}

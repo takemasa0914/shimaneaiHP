@@ -83,8 +83,16 @@ for (const p of posts) {
     image: origin + p.image, datePublished: p.date, inLanguage: "ja",
     publisher: { "@type": "Organization", "@id": origin + "/#organization", name: "ShimaneAI", url: origin + "/" }
   };
+  const breadcrumb = {
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "ホーム", item: origin + "/" },
+      { "@type": "ListItem", position: 2, name: "ブログ", item: origin + "/blog" },
+      { "@type": "ListItem", position: 3, name: p.title, item: url }
+    ]
+  };
   const meta = {
-    "og:type": "article", "og:locale": "ja_JP", "og:url": url,
+    "og:site_name": "ShimaneAI", "og:type": "article", "og:locale": "ja_JP", "og:url": url,
     "og:title": p.title + "｜ShimaneAI", "og:description": p.excerpt,
     "og:image": origin + p.image, "og:image:width": p.imageWidth,
     "og:image:height": p.imageHeight, "og:image:alt": p.imageAlt || p.title,
@@ -98,16 +106,29 @@ for (const p of posts) {
     '  <script type="application/ld+json">',
     JSON.stringify(article, null, 2).replace(/</g, "\\u003c"),
     "  </script>",
+    '  <script type="application/ld+json">',
+    JSON.stringify(breadcrumb, null, 2).replace(/</g, "\\u003c"),
+    "  </script>",
     "  <!-- blog:meta:end -->"
   ].join("\n");
   sync(file, html.replace(section, () => block));
   pages.push("/blog/" + p.slug);
 }
 
+// Use editorial dates only for substantial changes, never the deployment date.
+const changes = new Map([
+  ["/", "2026-12-20"],
+  ["/services", "2026-12-20"]
+]);
+for (const post of posts) {
+  if (post.modified && /^\d{4}-\d{2}-\d{2}$/.test(post.modified) && post.modified >= post.date)
+    changes.set("/blog/" + post.slug, post.modified);
+}
 if (!errors.length) sync("sitemap.xml", [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...pages.map(path => "  <url><loc>" + esc(origin + path) + "</loc></url>"),
+  ...pages.map(path => "  <url><loc>" + esc(origin + path) + "</loc>" +
+    (changes.has(path) ? "<lastmod>" + changes.get(path) + "</lastmod>" : "") + "</url>"),
   "</urlset>", ""
 ].join("\n"));
 
