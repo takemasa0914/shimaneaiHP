@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-summary-format",
+    "title": "長い文章をAIに要約させるコツ──「3行・箇条書き・社長向け」と形を指定して業務を時短する方法",
+    "date": "2026-12-20",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIに「要約して」とだけ頼むと、長すぎたり要点がずれたりしがちです。「長さ・形式・読み手」の3つを先に指定するコツと、島根の中小企業・自治体ですぐ使える要約プロンプト例・確認ポイントを解説します。",
+    "image": "/assets/blog/ai-summary-format.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "shimane-dx",
     "title": "島根の中小企業のDX、何から始める？ 松江の宿と出雲の工場で考える業務効率化",
     "date": "2026-12-20",
