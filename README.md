@@ -62,6 +62,10 @@ HiroshimAIの実績はShimaneAI自身の実績と区別し、公式サイトの�
 
 ## 検索への掲載
 
+公開前にリポジトリのルートで `node scripts/build-blog.mjs --check` と `node scripts/check-seo.mjs` を実行します（Node.js 20.1以降）。後者は dist の静的HTMLとサイトマップを照合し、正規URL、見出し、内部リンク、参照ファイル、画像のalt属性、JSON-LDの構文、GA4と所有権確認タグを検査します。ページの参照先は `/services#training` のようなルート相対URLで記述し、属性値は二重引用符で囲みます。Googleによる登録状況は Search Console の URL 検査で別途確認します。
+
+- 本文や重要なリンクを変更したときだけ、固定ページは `scripts/build-blog.mjs` の `changes`、記事は `posts.json` の任意項目 `modified` に更新日を YYYY-MM-DD で記録し、`node scripts/build-blog.mjs` を実行します。実際の更新日が不明な場合は日付を省略します。
+
 - 公開URLは https://shimaneai.com/ に統一します。記事を複製する際は `blog:meta:start` と `blog:meta:end` を残し、title と description も本文に合わせます。
 - 固定ページを追加したら、正規URLと `scripts/build-blog.mjs` の pages にも追加します。
 - トップの google-site-verification は Search Console の確認用です。ページ改修時にも残してください。
