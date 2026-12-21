@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-one-example-prompt",
+    "title": "AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術",
+    "date": "2026-12-21",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIに何度言い直しても文章の雰囲気や形式がそろわないときは、うまくいった過去データを「お手本」として1つ見せるのが近道です。島根の中小企業・自治体ですぐ使えるプロンプト例と、情報管理の確認ポイントを解説します。",
+    "image": "/assets/blog/ai-one-example-prompt.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "ai-summary-format",
     "title": "長い文章をAIに要約させるコツ──「3行・箇条書き・社長向け」と形を指定して業務を時短する方法",
     "date": "2026-12-20",

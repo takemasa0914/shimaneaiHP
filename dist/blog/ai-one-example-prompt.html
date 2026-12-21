@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <script src="/site-metrics.js" defer></script>
+  <meta name="robots" content="max-image-preview:large">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#072342">
+  <title>AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術｜ShimaneAI</title>
+  <meta name="description" content="生成AIに何度言い直しても文章の雰囲気や形式がそろわないときは、うまくいった過去データを「お手本」として1つ見せるのが近道です。島根の中小企業・自治体ですぐ使えるプロンプト例と、情報管理の確認ポイントを解説します。">
+  <!-- blog:meta:start -->
+  <link rel="canonical" href="https://shimaneai.com/blog/ai-one-example-prompt">
+  <meta property="og:site_name" content="ShimaneAI">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://shimaneai.com/blog/ai-one-example-prompt">
+  <meta property="og:title" content="AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術｜ShimaneAI">
+  <meta property="og:description" content="生成AIに何度言い直しても文章の雰囲気や形式がそろわないときは、うまくいった過去データを「お手本」として1つ見せるのが近道です。島根の中小企業・自治体ですぐ使えるプロンプト例と、情報管理の確認ポイントを解説します。">
+  <meta property="og:image" content="https://shimaneai.com/assets/blog/ai-one-example-prompt.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1420">
+  <meta property="og:image:alt" content="AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術">
+  <meta property="article:published_time" content="2026-12-21">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": "https://shimaneai.com/blog/ai-one-example-prompt",
+  "headline": "AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術",
+  "description": "生成AIに何度言い直しても文章の雰囲気や形式がそろわないときは、うまくいった過去データを「お手本」として1つ見せるのが近道です。島根の中小企業・自治体ですぐ使えるプロンプト例と、情報管理の確認ポイントを解説します。",
+  "image": "https://shimaneai.com/assets/blog/ai-one-example-prompt.png",
+  "datePublished": "2026-12-21",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://shimaneai.com/#organization",
+    "name": "ShimaneAI",
+    "url": "https://shimaneai.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://shimaneai.com/#organization",
+    "name": "ShimaneAI",
+    "url": "https://shimaneai.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://shimaneai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://shimaneai.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術",
+      "item": "https://shimaneai.com/blog/ai-one-example-prompt"
+    }
+  ]
+}
+  </script>
+  <!-- blog:meta:end -->
+  <link rel="icon" href="/assets/shimaneai-icon.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/vision.css">
+  <link rel="stylesheet" href="/education.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/journal.css">
+  <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="/voyage.css">
+  <script src="/voyage.js" defer></script>
+  <link rel="stylesheet" href="/blog.css">
+</head>
+<body id="top" data-page="blog">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="/">ホーム</a>
+        <a href="/services">業務内容</a>
+        <a href="/projects">地域の取り組み</a>
+        <a href="/future">未来の旅</a>
+        <a href="/members">メンバー</a>
+        <a href="/blog" aria-current="true">ブログ</a>
+      </nav>
+      <a class="header-cta" href="/#consultation">無料相談</a>
+      <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-menu" class="mobile-nav" aria-label="モバイルナビゲーション" hidden>
+        <a href="/">ホーム</a>
+        <a href="/services">業務内容</a>
+        <a href="/projects">地域の取り組み</a>
+        <a href="/future">未来の旅</a>
+        <a href="/members">メンバー</a>
+        <a href="/blog" aria-current="true">ブログ</a>
+        <a href="/#consultation">無料相談</a>
+    </nav>
+    <div class="reading-progress" aria-hidden="true"><span></span></div>
+  </header>
+  <main id="main">
+    <header class="article-head">
+      <div class="container article-head-inner">
+        <nav class="chapter-crumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">／</span><a href="/blog">ブログ</a><span aria-hidden="true">／</span><span aria-current="page">AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術</span></nav>
+        <p class="ink-label">AI活用のコツ</p>
+        <h1>AIの答えを良くする「お手本1つ」<br>ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術</h1>
+        <p class="chapter-deck">長い説明を重ねるより、「これが理想」という例を1つ添えるほうが速い。</p>
+        <p class="article-meta"><time datetime="2026-12-21">2026年12月21日</time><span class="blog-badge">AI活用のコツ</span><span>想定読者：島根の中小企業・自治体の担当者・経営者</span></p>
+      </div>
+    </header>
+
+    <article class="article-body">
+      <section class="article-section" aria-labelledby="lead-title">
+        <h2 id="lead-title">「丁寧に書いて」と頼んでも、毎回バラバラな文章になる理由</h2>
+        <p>生成AIにメールの下書きやお知らせ文を頼んだとき、「なんだか硬すぎる」「うちのお店の雰囲気と違う」「昨日は箇条書きだったのに、今日は長い文章になった」と感じたことはないでしょうか。</p>
+        <p>そこで「もっとやわらかく」「もう少し短く」「挨拶は簡潔に」と何度も条件を足していくうちに、かえって自分で書いたほうが早かった、となってしまいがちです。</p>
+        <p>こうした手戻りを一気に減らすコツが、<strong>ほしい答えの「お手本」を1つだけ先に見せること</strong>です。この記事では、島根の中小企業や自治体の現場で今日から使える「お手本1つ」の渡し方と、そのまま使えるプロンプト例・注意点を紹介します。</p>
+        <p class="article-note" role="note"><strong>ご注意：</strong>この記事に出てくる業務場面やお手本・指示文の例は、進め方を分かりやすく示すための<strong>説明用の架空例</strong>です。特定の企業・自治体の事例ではありません。</p>
+      </section>
+
+      <figure class="article-figure">
+        <img src="/assets/blog/ai-one-example-prompt.png" alt="AIの答えを良くするお手本1つの3ステップ：1.うまくいった過去データを1つ選ぶ、2.社外秘や個人情報を架空に置き換える、3.お手本と今回の情報を分けて渡す図解" width="1200" height="1420" loading="lazy" decoding="async">
+        <figcaption>図：お手本を1つ見せるだけでトーンや形式がそろう3ステップ</figcaption>
+      </figure>
+
+      <section class="article-section" aria-labelledby="why-title">
+        <h2 id="why-title">なぜ「お手本を1つ見せる」だけで答えの精度が上がるのか</h2>
+        <p>生成AIの活用では、指示文の中に入力と出力の具体例を添える手法を「ワンショット（例が1つ）」「フューショット（例が複数）」と呼びます。OpenAIの公式プロンプトガイドでも、少数の例をプロンプトに含めることで、モデルが暗黙のうちにパターンをくみ取って新しい入力にも適用できると解説されています。またGoogleのGeminiプロンプト設計ガイドでも、例を添えることで回答の形式・言い回し・範囲・全体的な型をそろえやすくなると紹介されています。</p>
+        <p>これは新入社員や後輩に仕事を頼む場面とよく似ています。「感じのいいお礼メールを書いて」と口頭で説明するより、「前回お客様から好評だったこのメールと同じ雰囲気で、日程だけ変えて書いて」と見本を1通渡すほうが、一発でイメージに近い仕上がりになります。</p>
+        <p>言葉で説明しにくい「自社らしい丁寧さ」「地域の方に伝わりやすいやわらかさ」「社内日報のちょうどいい長さ」は、ルールを10行書くより、<strong>お手本を1つ貼るほうがずっと正確に伝わる</strong>のです。</p>
+      </section>
+
+      <nav class="step-index" aria-label="お手本1つを使う3ステップ">
+        <ol>
+          <li><a href="#step-1"><span>01</span>うまくいった過去データを1つ選ぶ<small>好評だったメール・日報・案内文</small></a></li>
+          <li><a href="#step-2"><span>02</span>社外秘・個人情報を架空に置き換える<small>氏名・社名・金額は伏せて文体だけ残す</small></a></li>
+          <li><a href="#step-3"><span>03</span>【お手本】と【今回の情報】を分けて渡す<small>枠で区切り「同じ形式で」と指定する</small></a></li>
+        </ol>
+      </nav>
+
+      <section class="article-section article-step" id="step-1" aria-labelledby="step-1-title">
+        <p class="step-no">STEP 01</p>
+        <h2 id="step-1-title">うまくいった過去データを1つ選ぶ</h2>
+        <p>最初から立派なテンプレートを作る必要はありません。これまで社内で書いた文章の中から、<strong>「この書き方がちょうどよかった」と思うものを1つだけ</strong>選びます。</p>
+        <ul class="article-list">
+          <li><strong>接客・営業のメール</strong>：お客様や取引先から良い反応があった返信文を1通</li>
+          <li><strong>社内共有・日報</strong>：読みやすくて引き継ぎがスムーズだった報告メモを1件</li>
+          <li><strong>広報・お知らせ文</strong>：ホームページやSNS、町内回覧で分かりやすかった案内文を1本</li>
+        </ul>
+        <p>まずは1つで十分です。例を増やしすぎると準備が面倒になって続かないため、「一番よく使う業務のベストな1件」を手元のメモ帳や共有フォルダに置いておくところから始めましょう。</p>
+      </section>
+
+      <section class="article-section article-step" id="step-2" aria-labelledby="step-2-title">
+        <p class="step-no">STEP 02</p>
+        <h2 id="step-2-title">社外秘や個人情報を架空に置き換える</h2>
+        <p>過去の文章をそのまま貼り付ける前に、<strong>お客様のお名前、電話番号、住所、取引価格、未公開の契約条件など</strong>を「〇〇様」「A社」「〇月〇日」といった仮の表記に置き換えます。</p>
+        <p>AIに学ばせたいのは「中身のデータ」ではなく、<strong>文体・見出しの順番・挨拶の長さ・改行のリズムといった「型」</strong>です。固有名詞を伏せてしまえば、情報漏えいのリスクを抑えながら、社内の誰でも安全に使い回せる共通のお手本になります。</p>
+      </section>
+
+      <section class="article-section article-step" id="step-3" aria-labelledby="step-3-title">
+        <p class="step-no">STEP 03</p>
+        <h2 id="step-3-title">【お手本】と【今回の情報】を分けて渡す</h2>
+        <p>準備ができたら、指示文の中で<strong>「どこがお手本で、どこが今回の新しい情報なのか」</strong>を見出しや記号で区切って伝えます。境目がはっきりしていると、AIはお手本の文章を混ぜ込むミスを起こしにくくなります。</p>
+        <p>さらに「長さ」「形式」「読み手」の指定を組み合わせると、仕上がりは一段と安定します。形を指定するコツについては、<a class="inline-link" href="/blog/ai-summary-format">「長い文章をAIに要約させるコツ」</a>もあわせてご覧ください。</p>
+      </section>
+
+      <section class="article-section article-step" id="templates" aria-labelledby="templates-title">
+        <h2 id="templates-title">すぐ使える「お手本1つ」プロンプト例（3場面）</h2>
+        <p>島根の中小企業や地域の現場を想定した指示文の例です。お手本の部分を自社の文章に差し替えてお試しください。</p>
+
+        <div class="prompt-example">
+          <p class="prompt-label">例1：取引先へのお礼メールを自社らしいトーンで書くとき</p>
+          <p>「下の【お手本】と同じトーン・構成・文字量で、【今回の情報】をもとに取引先へのお礼メールを作成してください。今回の情報にない予定や約束は推測で書かないでください。<br>【お手本】<br>〇〇株式会社 △△様　いつもお世話になっております。××の□□です。先ほどはお忙しいなか打ち合わせのお時間をいただき、ありがとうございました。ご提案いただいた日程で準備を進め、来週火曜日までに資料をお送りいたします。引き続きよろしくお願いいたします。<br>【今回の情報】<br>相手：B社 営業部 担当者様／内容：試作品の感想をいただいたお礼／次の予定：今週金曜日に改善案をメール送付」</p>
+        </div>
+
+        <div class="prompt-example">
+          <p class="prompt-label">例2：現場のメモを、決まった書式の日報に整えるとき</p>
+          <p>「下の【お手本】とまったく同じ見出し・箇条書きの形式で、【今回のメモ】を日報に整理してください。メモに書かれていない項目は『記載なし』としてください。<br>【お手本】<br>■本日の作業：機械Aの定期点検と清掃を完了<br>■気づき・課題：部品Bの在庫が残り3個。来週前半までに発注が必要<br>■明日の予定：午前中に出荷準備、午後に部品Bの発注手続き<br>【今回のメモ】<br>午前は出荷12件おわり。午後は納品先のC店から梱包の相談あり。ダンボールMサイズがもうすぐ切れそう。明日は午前中に見積もり作成して連絡する。」</p>
+        </div>
+
+        <div class="prompt-example">
+          <p class="prompt-label">例3：イベントや休業のお知らせ文をやわらかくそろえるとき</p>
+          <p>「下の【お手本】と同じ親しみやすい文体と項目順で、【今回の情報】からSNS・ホームページ用のお知らせ文を作ってください。<br>【お手本】<br>いつもご利用ありがとうございます。〇月〇日（土）は地域行事のため、午後2時までの営業となります。ご不便をおかけしますが、お出かけ前にお立ち寄りいただけたら嬉しいです。<br>【今回の情報】<br>年末年始の休業：12月30日〜1月3日／年始の営業開始：1月4日午前10時から／ひと言：今年もありがとうございました」</p>
+        </div>
+      </section>
+
+      <section class="article-section article-step" id="cautions" aria-labelledby="cautions-title">
+        <h2 id="cautions-title">お手本を使う前に気をつけたい3つの注意点</h2>
+        <p>便利な「お手本1つ」ですが、仕事で安全に使うために次の3点だけ意識しておくと失敗を防げます。</p>
+        <ul class="article-list">
+          <li><strong>お手本の数字や固有名詞が混ざっていないか確認する</strong>：まれに、お手本に書いていた日付や商品名が新しい文章に紛れ込むことがあります。送信や公開の前に、日付・金額・宛名・担当名だけは必ず人の目で確かめましょう。</li>
+          <li><strong>足りない情報は推測で埋めさせない</strong>：「今回の情報にないことは推測で書かず『要確認』にして」と一言添えておくと、もっともらしい作り話を防げます。誤りを減らす工夫は<a class="inline-link" href="/blog/prevent-ai-hallucinations">「AIに『わからない』と言わせる一言」</a>でも詳しく紹介しています。</li>
+          <li><strong>社内でお手本を共有するルールを決めておく</strong>：個人情報の伏せ方や、どのAIサービスを使ってよいかは会社ごとに決めておくと安心です。小規模なチームで無理なくルールを作る手順は、<a class="inline-link" href="/blog/ai-adoption-shimane">島根の中小企業向けAI導入ガイド</a>も参考にしてください。</li>
+        </ul>
+      </section>
+
+      <section class="article-section article-step" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典・参考資料</h2>
+        <p>お手本を含めるプロンプト設計の考え方と、事業者がAIを安全に利活用するための指針については、以下の一次・公的資料を参照しています。</p>
+        <ul class="article-list">
+          <li><strong>OpenAI API Documentation「Prompt engineering（Few-shot learning）」</strong>：プロンプト内に少数の入出力例を含めることで、モデルがパターンをくみ取り、新しい入力にも望ましい形式で応答しやすくなることを解説しています。<br><a class="inline-link" href="https://developers.openai.com/api/docs/guides/prompt-engineering" target="_blank" rel="noopener noreferrer">Prompt engineering｜OpenAI API Documentation ↗</a>（2026年12月21日確認）</li>
+          <li><strong>Google AI for Developers「Prompt design strategies（Few-shot prompts）」</strong>：例を含むプロンプト（few-shot）は、モデルの出力の形式・言い回し・範囲・全体的なパターンを整えるのに有効であると説明しています。<br><a class="inline-link" href="https://ai.google.dev/gemini-api/docs/prompting-strategies" target="_blank" rel="noopener noreferrer">Prompt design strategies｜Gemini API Documentation ↗</a>（2026年12月21日確認）</li>
+          <li><strong>経済産業省・総務省「AI事業者ガイドライン（第1.2版）」</strong>：AIを利用する事業者が、情報管理やリスクへの配慮を踏まえて安全・安心にAIを活用するための指針をまとめています。<br><a class="inline-link" href="https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/index.html" target="_blank" rel="noopener noreferrer">AI事業者ガイドライン検討会（経済産業省）↗</a>（2026年12月21日確認）</li>
+        </ul>
+      </section>
+
+      <section class="article-section" aria-labelledby="closing-title">
+        <h2 id="closing-title">結び｜「うまくいった1通」を社内の資産にしてみる</h2>
+        <p>AIに思い通りの文章を書いてもらう一番の近道は、難しい専門用語を覚えることではなく、<strong>「うまくいった過去の1通」を伏せ字にしてお手本として見せること</strong>です。よく使うメールや日報のお手本を3つほど共有フォルダに集めておけば、新人のスタッフでもベテランに近い品質の下書きを短時間で作れるようになります。</p>
+        <p>自社の業務に合わせたお手本プロンプト集づくりや、現場スタッフ向けの勉強会は、<a class="inline-link" href="/services#training">ShimaneAIの研修・実践サポート</a>でもお手伝いしています。まずは今日、いつも書いているメール1通をお手本にして試してみてください。</p>
+      </section>
+    </article>
+
+    <aside class="last-invite article-cta" aria-labelledby="cta-title"><div class="container"><div><p class="ink-label">無料相談</p><h2 id="cta-title">自社らしい文体や書式を、そのままAI活用の型に。</h2><p>「よく使うメールや日報のお手本プロンプトを一緒に整えたい」「社内で安全に使うためのルールを決めたい」など、小さなご相談から歓迎しています。お客様の情報や社内の実データは、相談の段階では送らないでください。</p></div><a class="ink-button" href="/#consultation">業務でのAI活用を相談する <span aria-hidden="true">→</span></a></div></aside>
+    <p class="container article-back"><a class="ink-link" href="/blog">ブログの一覧へ戻る <span aria-hidden="true">←</span></a></p>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>次の1000年の物語を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/future">未来の旅</a><a href="/members">メンバー</a><a href="/blog">ブログ</a><a href="https://www.instagram.com/shimane_ai/" target="_blank" rel="noopener noreferrer" aria-label="ShimaneAI 公式Instagram（新しいタブ）">Instagram ↗</a><a href="https://x.com/ShimaneAI" target="_blank" rel="noopener noreferrer" aria-label="ShimaneAI 公式X（新しいタブ）">X ↗</a></div></div></div></footer>
+</body>
+</html>
