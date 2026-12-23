@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-email-draft-review",
+    "title": "AIに書かせたメールの下書き、そのまま送ってない？──「たたき台＋最後の一言」で信頼を守るビジネスメール活用術",
+    "date": "2026-12-23",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIにビジネスメールの下書きを任せると時短になりますが、そのまま送ると「よそよそしい」「事実誤認がある」と信頼を損ねかねません。島根の中小企業・自治体ですぐ使える確認の3ステップと、最後の一言の足し方を解説します。",
+    "image": "/assets/blog/ai-email-draft-review.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "ai-one-example-prompt",
     "title": "AIの答えを良くする「お手本1つ」──ほしい例を一つ見せるだけでトーンや形式がそろうプロンプト術",
     "date": "2026-12-21",
