@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-saved-time-reinvestment",
+    "title": "AIに任せて浮いた時間、何に使う？──1日15分の時短を「月約7時間」の価値に変える3つの決め方",
+    "date": "2026-12-25",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIで1日15分の時短ができても、使い道を決めておかないと雑務に溶けてしまいます。1か月で約5〜7時間になる「浮いた時間」を、島根の中小企業・自治体の現場で成果や余裕に変える3つのルールと実践例を解説します。",
+    "image": "/assets/blog/ai-saved-time-reinvestment.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "ai-email-draft-review",
     "title": "AIに書かせたメールの下書き、そのまま送ってない？──「たたき台＋最後の一言」で信頼を守るビジネスメール活用術",
     "date": "2026-12-23",
