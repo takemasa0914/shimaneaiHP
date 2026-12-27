@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-meeting-minutes",
+    "title": "AIで議事録を作る方法──文字起こしから「決定事項・担当・期限」を整理する3ステップ",
+    "date": "2026-12-27",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIで議事録を作るには？ 島根の中小企業・自治体向けに、録音前の確認、文字起こしから決定事項・担当・期限を抜き出すプロンプト例、共有前に人が確認するポイントを3ステップで解説します。",
+    "image": "/assets/blog/ai-meeting-minutes.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "ai-saved-time-reinvestment",
     "title": "AIに任せて浮いた時間、何に使う？──1日15分の時短を「月約7時間」の価値に変える3つの決め方",
     "date": "2026-12-25",
