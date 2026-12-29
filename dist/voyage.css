@@ -280,3 +280,12 @@ body { color:var(--v-ink); background:var(--v-paper); }
 .dx-local b { color:#165d59; }
 .dx-local > a { text-decoration:underline; text-underline-offset:.25em; color:#165d59; line-height:2; }
 @media(max-width:760px) { .dx-local > div { grid-template-columns:minmax(0,1fr); } }
+
+.local-links { display:flex; justify-content:center; gap:clamp(20px,6vw,88px); border-bottom:1px solid var(--v-rule); }
+.local-links a { display:flex; align-items:center; justify-content:space-between; gap:1em; padding:20px 0; color:#165d59; font-weight:600; }
+.local-links a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:.3em; }
+@media(max-width:680px) {
+  .local-links { flex-direction:column; gap:0; }
+  .local-links a { padding:14px 0; font-size:.95rem; }
+  .local-links a+a { border-top:1px solid var(--v-rule); }
+}

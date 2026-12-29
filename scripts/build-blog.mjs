@@ -63,7 +63,7 @@ update("blog.html", posts);
 
 // 記事を複製しても古い正規URLや紹介画像を残さない。
 const origin = "https://shimaneai.com";
-const pages = ["/", "/services", "/projects", "/members", "/blog", "/future"];
+const pages = ["/", "/services", "/dx", "/projects", "/members", "/blog", "/future"];
 function sync(file, content) {
   const path = join(root, file);
   if (existsSync(path) && readFileSync(path, "utf8") === content) return;
@@ -118,8 +118,9 @@ for (const p of posts) {
 
 // Use editorial dates only for substantial changes, never the deployment date.
 const changes = new Map([
-  ["/", "2026-12-20"],
-  ["/services", "2026-12-20"],
+  ["/", "2026-12-29"],
+  ["/services", "2026-12-29"],
+  ["/dx", "2026-12-29"],
   ["/blog", "2026-12-20"]
 ]);
 for (const post of posts) {

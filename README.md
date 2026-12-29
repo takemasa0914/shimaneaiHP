@@ -6,6 +6,7 @@
 
 - `dist/index.html`：関連企業へのリンク、理念、拠点情報、無料相談
 - `dist/services.html`（`/services`）：業務内容と業種別の活用例
+- `dist/dx.html`（`/dx`）：島根県の中小企業向けDX支援、相談の準備と進め方
 - `dist/members.html`（`/members`）：代表・共同研究者・教育部門の協力者・研修講師の紹介と開発実績
 - `dist/projects.html`（`/projects`）：プロジェクト、ハッカソン、文化・学び・地域連携
 - `dist/blog.html`（`/blog`）：ブログの記事一覧
