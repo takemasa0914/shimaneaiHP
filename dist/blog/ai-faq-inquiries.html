@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <script src="/site-metrics.js" defer></script>
+  <meta name="robots" content="max-image-preview:large">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#072342">
+  <title>AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ｜ShimaneAI</title>
+  <meta name="description" content="生成AIでよくある質問（FAQ）を作るには？ 島根の中小企業・商店・自治体向けに、質問の整理、回答のプロンプト例、公開前の確認と更新方法を3ステップで解説します。">
+  <!-- blog:meta:start -->
+  <link rel="canonical" href="https://shimaneai.com/blog/ai-faq-inquiries">
+  <meta property="og:site_name" content="ShimaneAI">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://shimaneai.com/blog/ai-faq-inquiries">
+  <meta property="og:title" content="AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ｜ShimaneAI">
+  <meta property="og:description" content="生成AIでよくある質問（FAQ）を作るには？ 島根の中小企業・商店・自治体向けに、質問の整理、回答のプロンプト例、公開前の確認と更新方法を3ステップで解説します。">
+  <meta property="og:image" content="https://shimaneai.com/assets/blog/ai-faq-inquiries.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1420">
+  <meta property="og:image:alt" content="AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": "https://shimaneai.com/blog/ai-faq-inquiries",
+  "headline": "AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ",
+  "description": "生成AIでよくある質問（FAQ）を作るには？ 島根の中小企業・商店・自治体向けに、質問の整理、回答のプロンプト例、公開前の確認と更新方法を3ステップで解説します。",
+  "image": "https://shimaneai.com/assets/blog/ai-faq-inquiries.png",
+  "datePublished": "2026-12-30",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://shimaneai.com/#organization",
+    "name": "ShimaneAI",
+    "url": "https://shimaneai.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://shimaneai.com/#organization",
+    "name": "ShimaneAI",
+    "url": "https://shimaneai.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://shimaneai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://shimaneai.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ",
+      "item": "https://shimaneai.com/blog/ai-faq-inquiries"
+    }
+  ]
+}
+  </script>
+  <!-- blog:meta:end -->
+  <link rel="icon" href="/assets/shimaneai-icon.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/vision.css">
+  <link rel="stylesheet" href="/education.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/journal.css">
+  <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="/voyage.css">
+  <script src="/voyage.js" defer></script>
+  <link rel="stylesheet" href="/blog.css">
+</head>
+<body id="top" data-page="blog">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="/">ホーム</a>
+        <a href="/services">業務内容</a>
+        <a href="/projects">地域の取り組み</a>
+        <a href="/future">未来の旅</a>
+        <a href="/members">メンバー</a>
+        <a href="/blog" aria-current="true">ブログ</a>
+      </nav>
+      <a class="header-cta" href="/#consultation">無料相談</a>
+      <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-menu" class="mobile-nav" aria-label="モバイルナビゲーション" hidden>
+        <a href="/">ホーム</a>
+        <a href="/services">業務内容</a>
+        <a href="/projects">地域の取り組み</a>
+        <a href="/future">未来の旅</a>
+        <a href="/members">メンバー</a>
+        <a href="/blog" aria-current="true">ブログ</a>
+        <a href="/#consultation">無料相談</a>
+    </nav>
+    <div class="reading-progress" aria-hidden="true"><span></span></div>
+  </header>
+  <main id="main">
+    <header class="article-head">
+      <div class="container article-head-inner">
+        <nav class="chapter-crumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">／</span><a href="/blog">ブログ</a><span aria-hidden="true">／</span><span aria-current="page">AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ</span></nav>
+        <p class="ink-label">AI活用のコツ</p>
+        <h1>AIでよくある質問（FAQ）を作る方法<br>商店や自治体の問い合わせ対応を整える3ステップ</h1>
+        <p class="chapter-deck">AIは回答の下書き、人は内容の確認と更新。くり返す問い合わせを、誰にでも使える案内に変える。</p>
+        <p class="article-meta"><time datetime="2026-12-30">2026年12月30日</time><span class="blog-badge">AI活用のコツ</span><span>想定読者：島根の中小企業・自治体の担当者・経営者</span></p>
+      </div>
+    </header>
+
+    <article class="article-body">
+      <section class="article-section" aria-labelledby="lead-title">
+        <h2 id="lead-title">AIでよくある質問（FAQ）を作ると、くり返す問い合わせを整理できる</h2>
+        <p>「年末年始はいつ休みですか」「駐車場はありますか」「この手続きには何が必要ですか」。商店でも自治体の窓口でも、似たような質問に何度も答える場面があります。生成AIは、既存の案内をもとに、よくある質問と回答、いわゆるFAQの下書きを作る作業に使えます。</p>
+        <p>島根県出雲市は2025年12月の全員協議会資料で、市ホームページのAI検索について、公式情報をもとにAIが回答を作り、情報をわかりやすくする取り組みとして紹介しています。新しいシステムを導入する前でも、まずは手元の案内から数問のFAQを整えることができます。</p>
+        <p>この記事では、島根の中小企業と自治体向けに、<strong>「質問の整理」「回答の下書き」「確認と更新」</strong>の3ステップを紹介します。</p>
+        <p class="article-note" role="note"><strong>ご注意：</strong>この記事の商店、窓口、案内文の例は、進め方を示すための<strong>説明用の架空例</strong>です。特定の店舗・自治体の事例ではありません。</p>
+      </section>
+
+      <figure class="article-figure">
+        <img src="/assets/blog/ai-faq-inquiries.png" alt="AIでよくある質問（FAQ）を作る3ステップ：1.くり返す質問を個人情報なしで整理する、2.公開できる資料を渡して回答の下書きを作る、3.人が確認して公開し更新日を決める図解" width="1200" height="1420" loading="lazy" decoding="async">
+        <figcaption>図：AIでFAQの下書きを作り、人が確認して公開・更新するまでの3ステップ</figcaption>
+      </figure>
+
+      <nav class="step-index" aria-label="AIでよくある質問を作る3ステップ">
+        <ol>
+          <li><a href="#step-1"><span>01</span>くり返す質問を整理する<small>個人情報を除いて質問だけを集める</small></a></li>
+          <li><a href="#step-2"><span>02</span>資料を渡して回答の下書きを作る<small>根拠のない回答は「要確認」にする</small></a></li>
+          <li><a href="#step-3"><span>03</span>人が確認し、更新日を決める<small>個別対応が必要な質問は担当者へつなぐ</small></a></li>
+        </ol>
+      </nav>
+
+      <section class="article-section article-step" id="step-1" aria-labelledby="step-1-title">
+        <p class="step-no">STEP 01</p>
+        <h2 id="step-1-title">AIに入力する前に、くり返す質問を3つ選ぶ</h2>
+        <p>最初に、電話や店頭、窓口でよく聞かれる質問を担当者に聞いてみましょう。営業時間、駐車場、支払い方法、手続きの持ち物など、多くの人に同じ答えを返せる質問を3つ選ぶと、確認もしやすくなります。返金の可否や個別の受給資格など、人によって判断が変わる質問は後回しにします。</p>
+        <p>質問を選んだら、根拠になる資料を集めます。最新の営業カレンダー、公開済みの店舗案内、自治体の手続き案内などです。資料ごとに確認日を書き添え、古い資料と新しい資料で内容が違わないかを見ておきます。</p>
+        <p>問い合わせメールや相談記録を、そのままAIに貼り付けるのは避けてください。必要な質問だけを「駐車場はありますか」のように書き直します。個人情報保護委員会は、個人情報取扱事業者が個人情報を含むプロンプトを入力する際、利用目的に必要な範囲内かを確認するよう求めています。地方公共団体などの行政機関等には、必要最小限の利用が求められています。組織が認めたサービスを使い、予約番号や非公開の連絡先も入力しないようにしましょう。</p>
+      </section>
+
+      <section class="article-section article-step" id="step-2" aria-labelledby="step-2-title">
+        <p class="step-no">STEP 02</p>
+        <h2 id="step-2-title">よくある質問の回答をAIで作るプロンプト例</h2>
+        <p>AIには、役割、読む人、参照する資料、出力の形を伝えます。個人情報保護委員会は、生成AIの応答に不正確な内容が含まれることがあると指摘しています。そのため、渡した資料だけを使わせ、資料にない内容は「要確認」と書かせておくのがよいでしょう。次は、商店が年末年始のFAQを作る指示の例です。</p>
+        <div class="prompt-example">
+          <p class="prompt-label">よくある質問の下書きに使えるプロンプト例</p>
+          <p>「あなたは商店の案内文を作る担当者です。初めて来店するお客様向けに、【質問】への回答の下書きを【資料】だけを使って作ってください。各回答は最初の一文で結論を書き、その後に条件や例外を短い文で続けてください。資料に書かれていないことは推測せず『要確認』としてください。回答ごとに、根拠にした資料の番号も付けてください。」</p>
+          <p>「【質問】1. 年末年始はいつ休みですか。2. 駐車場はありますか。3. カードで支払えますか。」</p>
+          <p>「【資料】資料1：12月31日から1月3日まで休業し、1月4日から通常営業します。資料2：店舗の裏に駐車場があります。店頭で場所を案内します。」</p>
+        </div>
+        <p>この例では、支払い方法の情報がありません。出力を見たときに、カード払いの回答が「要確認」になっているかを確かめます。もしAIが「各種カードが使えます」と書いていたら、その回答は削除してください。自治体で使う場合は、【資料】を公開している手続き案内に置き換え、「対象者」「必要な持ち物」「受付窓口」に分けて答えるよう指定すると、住民が読みやすくなります。</p>
+        <p>AIに不明な点を不明と答えさせる工夫は、<a class="inline-link" href="/blog/prevent-ai-hallucinations">「AIに『わからない』と言わせる一言」</a>でも解説しています。</p>
+      </section>
+
+      <section class="article-section article-step" id="step-3" aria-labelledby="step-3-title">
+        <p class="step-no">STEP 03</p>
+        <h2 id="step-3-title">AIで作ったFAQの公開前チェックと更新方法</h2>
+        <p>担当者が、下書きを元の資料と照らし合わせてから公開します。確認するときは、次の点を順に見直してください。</p>
+        <ul class="article-list">
+          <li><strong>事実</strong>：日付、時間、料金、場所、連絡先が最新の資料と一致しているか。</li>
+          <li><strong>条件</strong>：「予約が必要」「一部の商品を除く」などの条件や例外が抜けていないか。</li>
+          <li><strong>わかりやすさ</strong>：職場の中だけで通じる言葉や、初めての人が知らない略語を使っていないか。</li>
+          <li><strong>相談先</strong>：FAQで解決しない場合に、どこへ問い合わせればよいかが書かれているか。</li>
+        </ul>
+        <p>冬は雪や道路の状況で、予定どおり進められない日もあります。「たぶん、いつもどおりです」と案内したくなっても、不確かなときは、確認した時点の情報と問い合わせ先を伝えましょう。災害時の案内や、返金、個別の行政手続きに関わる質問は、自動で回答を送らず、担当者が内容を判断します。</p>
+        <p>公開するページには更新日を入れ、社内の一覧には更新担当者を기록しておきます。年末年始の案内なら、年明けに削除する日も一緒に決めておきましょう。新しく届いた質問のうち、くり返し出るものをFAQに加えると、次の担当者も同じ答えを使えます。個別の返信文を作るときは、<a class="inline-link" href="/blog/ai-email-draft-review">AIに書かせたメールの下書きを確認する方法</a>も参考にしてください。</p>
+      </section>
+
+      <section class="article-section article-step" id="operations" aria-labelledby="operations-title">
+        <h2 id="operations-title">中小企業・自治体で問い合わせ対応のAI活用を続けるコツ</h2>
+        <p>確認済みのFAQは、ホームページだけでなく、店頭の掲示や窓口の担当者用メモにも使えます。ただし、配る場所が増えると修正漏れも起きやすくなります。どれを元の原稿にするかを決め、修正したら印刷物も差し替える手順を共有してください。</p>
+        <p>総務省が2025年10月31日時点で行った調査でも、生成AIをカスタマイズしていると回答した自治体が使う業務知識として、マニュアルやFAQ集などが挙げられています。専用の仕組みがなくても、正確なFAQを一つつくることは、将来のAI活用にもつながります。まずは試した期間に、同じ質問が減ったか、新しくわかりにくかった点はないかを担当者同士で振り返りましょう。</p>
+      </section>
+
+      <section class="article-section article-step" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典・参考資料</h2>
+        <ul class="article-list">
+          <li><strong>出雲市総務部情報政策課「デジタルファーストの取組状況について」</strong>（2025年12月22日）<br><a class="inline-link" href="https://www.city.izumo.shimane.jp/www/contents/1766368601508/simple/houkoku3.pdf" target="_blank" rel="noopener noreferrer">デジタルファーストの取組状況について（出雲市・PDF）↗</a>（2026年12月30日確認）</li>
+          <li><strong>個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」</strong>（2023年6月2日）<br><a class="inline-link" href="https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf" target="_blank" rel="noopener noreferrer">生成AIサービスの利用に関する注意喚起等（個人情報保護委員会・PDF）↗</a>（2026年12月30日確認）</li>
+          <li><strong>総務省「自治体における生成AI導入状況（令和7年度）」</strong>（2026年4月24日版）<br><a class="inline-link" href="https://www.soumu.go.jp/main_content/001070295.pdf" target="_blank" rel="noopener noreferrer">自治体における生成AI導入状況（総務省・PDF）↗</a>（2026年12月30日確認）</li>
+        </ul>
+      </section>
+
+      <section class="article-section" aria-labelledby="closing-title">
+        <h2 id="closing-title">結び｜まずは、よく聞かれる質問を一つAIでFAQにする</h2>
+        <p>AIに任せるのは、FAQの下書きまでです。今日よく聞かれた質問を一つ選び、公開できる資料を渡すところから始めてみてください。人が確認した回答を少しずつ増やしていけば、担当者が休む日にも、お客様や住民へ同じ案内を届けられます。</p>
+      </section>
+    </article>
+
+
+    <aside class="last-invite article-cta" aria-labelledby="cta-title"><div class="container"><div><p class="ink-label">無料相談</p><h2 id="cta-title">問い合わせ対応を、無理なく続ける。</h2><p>「よくある質問をAIで整理したい」「職場で使うAIのルールを相談したい」など、小さなご相談から歓迎しています。お客様の情報や社内の実データは、相談の段階では送らないでください。</p></div><a class="ink-button" href="/#consultation">業務でのAI活用を相談する <span aria-hidden="true">→</span></a></div></aside>
+    <p class="container article-back"><a class="ink-link" href="/blog">ブログの一覧へ戻る <span aria-hidden="true">←</span></a></p>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="/" aria-label="ShimaneAI ホーム"><img src="/assets/shimaneai-logo.png" alt="ShimaneAI" width="763" height="209"></a><p>次の1000年の物語を、島根から。</p><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><p>© 2026 ShimaneAI</p><div class="footer-links"><a href="/services">業務内容</a><a href="/projects">地域の取り組み</a><a href="/future">未来の旅</a><a href="/members">メンバー</a><a href="/blog">ブログ</a><a href="https://www.instagram.com/shimane_ai/" target="_blank" rel="noopener noreferrer" aria-label="ShimaneAI 公式Instagram（新しいタブ）">Instagram ↗</a><a href="https://x.com/ShimaneAI" target="_blank" rel="noopener noreferrer" aria-label="ShimaneAI 公式X（新しいタブ）">X ↗</a></div></div></div></footer>
+</body>
+</html>

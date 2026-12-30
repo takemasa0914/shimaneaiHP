@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-faq-inquiries",
+    "title": "AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ",
+    "date": "2026-12-30",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIでよくある質問（FAQ）を作るには？ 島根の中小企業・商店・自治体向けに、質問の整理、回答のプロンプト例、公開前の確認と更新方法を3ステップで解説します。",
+    "image": "/assets/blog/ai-faq-inquiries.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "ai-multilingual-guide",
     "title": "AIで多言語の案内文を作る方法──民宿や自治体で使える、翻訳の下書きから確認までの3ステップ",
     "date": "2026-12-28",
