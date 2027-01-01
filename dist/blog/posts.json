@@ -1,5 +1,17 @@
 [
   {
+    "slug": "ai-input-rules-privacy",
+    "title": "生成AIに個人情報を入力してもいい？──2027年の仕事始めに決める中小企業・自治体の入力ルール",
+    "date": "2027-01-01",
+    "category": "AI活用のコツ",
+    "excerpt": "生成AIに個人情報や社内機密を入力してよいのでしょうか。島根の中小企業・自治体向けに、2027年の仕事始めに確認したい設定、入力してよい情報の分け方、誤入力したときの対応を解説します。",
+    "image": "/assets/blog/ai-input-rules-privacy.png",
+    "imageWidth": 1200,
+    "imageHeight": 1420,
+    "imageAlt": "",
+    "author": "ShimaneAI"
+  },
+  {
     "slug": "ai-faq-inquiries",
     "title": "AIでよくある質問（FAQ）を作る方法──商店や自治体の問い合わせ対応を整える3ステップ",
     "date": "2026-12-30",
